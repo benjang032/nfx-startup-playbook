@@ -1,0 +1,20 @@
+{
+  "name": "nfx-startup-playbook",
+  "interface": {
+    "displayName": "NFX Startup Playbook"
+  },
+  "plugins": [
+    {
+      "name": "nfx-startup-playbook",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

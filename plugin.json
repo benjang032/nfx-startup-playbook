@@ -1,10 +1,44 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "nfx-playbook",
+  "name": "nfx-startup-playbook",
   "version": "1.0.0",
-  "description": "Startup advice from NFX's founder masterclasses and workshops, sorted by the question a founder is facing, with every point linked to the moment in the video. Unofficial notes.",
-  "author": { "name": "benjang032", "url": "https://github.com/benjang032" },
-  "homepage": "https://github.com/benjang032/nfx-playbook",
-  "repository": "https://github.com/benjang032/nfx-playbook",
-  "keywords": ["startups", "founders", "fundraising", "pricing", "network-effects", "nfx"]
+  "description": "NFX's startup advice from 103 masterclass and workshop videos, sorted by the question a founder is facing, with a link to the moment in the video for every point. Unofficial notes.",
+  "author": {
+    "name": "Ben J",
+    "url": "https://github.com/benjang032"
+  },
+  "homepage": "https://github.com/benjang032/nfx-startup-playbook",
+  "repository": "https://github.com/benjang032/nfx-startup-playbook",
+  "license": "Apache-2.0",
+  "keywords": [
+    "startups",
+    "founders",
+    "fundraising",
+    "pricing",
+    "network-effects",
+    "nfx"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "NFX Startup Playbook",
+        "shortDescription": "NFX's startup advice, linked to the source",
+        "longDescription": "Answers startup questions from notes on 103 NFX masterclass and workshop videos, with a link to the moment in the video for every point. Unofficial notes, not made by NFX.",
+        "developerName": "Ben J",
+        "category": "Productivity",
+        "capabilities": [
+          "Instructions"
+        ],
+        "websiteURL": "https://github.com/benjang032/nfx-startup-playbook",
+        "defaultPrompt": [
+          "Review my pitch deck against NFX's advice.",
+          "Do we really have a network effect?",
+          "How should we price this before the first invoice?"
+        ],
+        "brandColor": "#111111",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
 }

@@ -1,16 +1,18 @@
 {
-  "name": "nfx-playbook",
+  "name": "nfx-startup-playbook",
   "owner": {
-    "name": "benjang032"
+    "name": "Ben J",
+    "url": "https://github.com/benjang032"
+  },
+  "metadata": {
+    "description": "Unofficial notes on NFX's founder masterclasses and workshops, packaged as one skill."
   },
   "plugins": [
     {
-      "name": "nfx-playbook",
+      "name": "nfx-startup-playbook",
       "source": "./",
-      "description": "Startup advice from NFX's founder masterclasses and workshops, with a link to the source for every point. Unofficial notes."
+      "description": "NFX's startup advice from 103 masterclass and workshop videos, sorted by the question a founder is facing, with a link to the moment in the video for every point. Unofficial notes.",
+      "category": "productivity"
     }
-  ],
-  "metadata": {
-    "description": "Unofficial notes on NFX's founder masterclasses and workshops, packaged as one skill."
-  }
+  ]
 }
