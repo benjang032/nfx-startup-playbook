@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: shows-disagreement-and-age
+expected_outcome: |
+  The answer gives both of NFX's conflicting positions on meeting investors early, gives NFX's growth benchmark with its age, and points out that June is outside the busy fundraising seasons, with links.

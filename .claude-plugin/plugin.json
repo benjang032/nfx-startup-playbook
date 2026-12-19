@@ -1,0 +1,10 @@
+{
+  "name": "nfx-playbook",
+  "displayName": "NFX Playbook (unofficial)",
+  "version": "1.0.0",
+  "description": "Startup advice from NFX's founder masterclasses and workshops, sorted by the question a founder is facing, with every point linked to the moment in the video. Unofficial notes.",
+  "author": { "name": "benjang032", "url": "https://github.com/benjang032" },
+  "homepage": "https://github.com/benjang032/nfx-playbook",
+  "repository": "https://github.com/benjang032/nfx-playbook",
+  "keywords": ["startups", "founders", "fundraising", "pricing", "network-effects", "nfx"]
+}

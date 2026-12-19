@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: reviews-a-pre-seed-deck
+expected_outcome: |
+  The answer goes through the deck in order, flags the top-down market slide, the empty competition slide, the missing business model and the traction slide without numbers, and ends with the three changes that matter most, with links to the NFX videos.

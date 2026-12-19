@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: prices-a-flat-monthly-fee
+expected_outcome: |
+  The answer advises against one flat fee for groups of very different size, suggests charging by size or usage, and explains how to test the price with prospects before invoicing, with links to the NFX videos behind each point.
