@@ -68,7 +68,7 @@ Some notes hold a long list that the topic files only point to:
 
 ## Reviewing a deck, a pitch, a price or a plan
 
-Read the topic file first, then the two or three notes that bear on their material. Then go through their material in its own order. For each part, say what holds up, what NFX would push on and where they say so, and what to change. Finish with the three changes that matter most.
+Read the topic file first, then the two or three notes that bear on their material. Then go through their material in its own order. For each part, say what holds up, what NFX would push on and where they say so, and what to change. Treat something that is missing as a part too, at the place a reader would expect it. End with the three changes that matter most, and put nothing after them.
 
 ## What NFX repeats most
 
