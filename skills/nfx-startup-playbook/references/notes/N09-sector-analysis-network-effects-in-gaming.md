@@ -2,7 +2,7 @@
 title: "Sector Analysis: Network Effects In Gaming"
 series: network-effects-masterclass
 episode: 9
-speakers: [unnamed NFX co-founder]
+speakers: [Gigi Levy-Weiss]
 video: https://youtu.be/POnhppphzwo
 length: "16:51"
 code: N9
@@ -119,7 +119,6 @@ topics: [network-effects, defensibility, retention, marketplaces, sector-specifi
 
 ## Read with care
 
-- The speaker is not named. He describes setting up the fund with James, and watching Israeli companies.
 - User, revenue and Epic store figures are undated and unsourced. The recording is older than the 2026 upload: he describes web3 gaming as a trend of the last couple of years.
 - It is unclear whether the $30 billion is Valve's own revenue or all sales through Steam. He uses both framings.
 - The retention and spending gains from clans are stated without numbers.

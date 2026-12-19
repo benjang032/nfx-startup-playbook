@@ -23,7 +23,7 @@ topics: [pricing, speed, positioning-and-language, metrics]
   - 3. Look for someone other than the user to pay
   - 4. In B2B, sell to the top and to whoever owns the budget
   - 5. Add usage fees to a subscription
-  - 6. Put every variable cost into gross margin
+  - 6. Estimate the cost of serving one more customer
   - 7. Start at the price of what customers already use
   - 8. Check that price against your costs and the value created
   - 9. Ask about price before you build
@@ -55,8 +55,8 @@ topics: [pricing, speed, positioning-and-language, metrics]
 ### 5. Add usage fees to a subscription
 [6:53](https://youtu.be/yJb-v3oiY68?t=413) A flat fee loses everyone who values the product below the price. [7:35](https://youtu.be/yJb-v3oiY68?t=455) It also undercharges the people who get far more from it. Usage fees track what each customer is willing to pay. [8:17](https://youtu.be/yJb-v3oiY68?t=497) Lower tiers can pick up some of the people below your main price.
 
-### 6. Put every variable cost into gross margin
-[8:57](https://youtu.be/yJb-v3oiY68?t=537) Gross margin is price minus the full cost of delivering one more unit. Founders forget shipping, sales pay, marketing, [9:41](https://youtu.be/yJb-v3oiY68?t=581) interest and the labour needed when something goes wrong. [11:04](https://youtu.be/yJb-v3oiY68?t=664) If you think you are a software company but your margin is 40%, investors will not value you as one.
+### 6. Estimate the cost of serving one more customer
+[8:57](https://youtu.be/yJb-v3oiY68?t=537) Currier subtracts the full marginal cost of delivery from price. Founders forget shipping, sales pay, marketing, [9:41](https://youtu.be/yJb-v3oiY68?t=581) interest and the labour needed when something goes wrong. [11:04](https://youtu.be/yJb-v3oiY68?t=664) If you think you are a software company but your margin is 40%, investors will not value you as one.
 
 ### 7. Start at the price of what customers already use
 [11:44](https://youtu.be/yJb-v3oiY68?t=704) Match a direct competitor or a substitute. If you charge more at the start, you will not know why it isn't selling. If you charge less, you look worse and lose the margin that pays for your next engineer. Go lower only if your whole business runs at a lower cost. [12:26](https://youtu.be/yJb-v3oiY68?t=746) Otherwise add value until an equal or higher price makes sense, and avoid businesses you can only win on price.
@@ -104,7 +104,9 @@ topics: [pricing, speed, positioning-and-language, metrics]
 
 **Usage fees to consider** [7:35](https://youtu.be/yJb-v3oiY68?t=455): per seat, API call, extra capability, storage amount, transaction, revenue processed, location, or paying to be served faster.
 
-**Gross margin by type of business** [9:41](https://youtu.be/yJb-v3oiY68?t=581) [10:22](https://youtu.be/yJb-v3oiY68?t=622) [11:04](https://youtu.be/yJb-v3oiY68?t=664)
+**Editor's view.** Currier includes sales, marketing and financing in his unit economics. Keep this broad calculation separate from reported gross margin. Specify the costs included and divide profit by revenue to express a margin as a percentage.
+
+**Margin examples by type of business** [9:41](https://youtu.be/yJb-v3oiY68?t=581) [10:22](https://youtu.be/yJb-v3oiY68?t=622) [11:04](https://youtu.be/yJb-v3oiY68?t=664)
 
 | Business | Margin |
 |---|---|
@@ -151,7 +153,7 @@ topics: [pricing, speed, positioning-and-language, metrics]
 ## Do this
 1. Rewrite your pitch so the first line says how much more money the buyer makes.
 2. List everyone who could pay, including third parties, and name who owns the budget.
-3. Recalculate gross margin with every variable cost and compare it with the table.
+3. List the costs that rise with usage. Compare figures only when they count the same costs.
 4. Run four willingness-to-pay interviews with a mock-up.
 5. Cut your pricing page to three or four options and add one tier that feels too expensive.
 6. Write down the exact event that turns a free user into a paying one.

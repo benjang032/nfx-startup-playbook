@@ -2,7 +2,7 @@
 title: The 4 Pillars of Defensibility
 series: network-effects-masterclass
 episode: 4
-speakers: [unnamed NFX partner who founded Trulia]
+speakers: [Pete Flint]
 video: https://youtu.be/JAVQfDrM8BQ
 length: "16:32"
 code: N4
@@ -13,7 +13,7 @@ topics: [defensibility, network-effects, positioning-and-language, marketplaces]
 
 # The 4 Pillars of Defensibility
 
-**Takeaway:** Digital companies defend themselves with network effects, brand, embedding and scale, plus intellectual property in science. Start with network effects, add brand and embedding over time, and leave scale until you are large.
+**Takeaway:** Digital companies defend themselves with network effects, brand, embedding and scale, plus intellectual property in science. Consider network effects and define the brand early. Embedding and scale can deepen the defence over time.
 
 ## Contents
 
@@ -120,7 +120,6 @@ topics: [defensibility, network-effects, positioning-and-language, marketplaces]
 
 ## Read with care
 
-- The speaker is not named in the video. He describes joining lastminute.com's founding team, founding Trulia and being at NFX.
 - The upload date is 2026-12-03. This episode has few dated references. The rest of the course points to a recording several years earlier.
 - The title says four pillars. IP is a fifth that he limits to certain categories.
 - The order of building is NFX's preference, based on experience. No data is given.

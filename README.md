@@ -15,7 +15,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-111111?style=flat-square" alt="Apache 2.0 license"></a>
 </p>
 
-Ask your assistant a startup question. It answers from NFX's talks, for your company, and gives you a link to the moment in the video behind each point.
+Ask your assistant a startup question. The playbook helps it use your numbers, recommend a next step and link you to the relevant video passage or essay.
 
 ```bash
 npx skills add benjang032/nfx-startup-playbook
@@ -54,12 +54,12 @@ A founder asked whether 12% growth a month is enough to get seed meetings. This 
 >
 > What NFX stresses more than the growth rate is retention. It says retention matters most, because it shows whether the business can get big. [C3 0:01](https://youtu.be/RoFzvfP4NEE?t=1)
 
-Every answer works this way:
+The skill asks the assistant to keep four things clear.
 
-- **A link for each point.** It opens the video at the moment the point is made, so you can check it.
+- **The source.** Links open near the relevant passage. Where captions were unavailable, the notes cite an essay.
 - **Three voices kept apart.** What NFX said, what the note-taker thinks, and what the assistant thinks are each marked.
 - **The age of the advice.** Many workshops were recorded between 2015 and 2019. The assistant says so when it matters.
-- **NFX's disagreements with itself.** Where two talks give opposite advice, you get both.
+- **When the advice applies.** Two speakers may be discussing different stages, markets or objectives.
 
 ## Install
 
@@ -108,7 +108,7 @@ Import `nfx-startup-playbook-plugin.zip` from [Releases](https://github.com/benj
 
 ### Any other chat
 
-Attach [nfx-startup-playbook.md](nfx-startup-playbook.md) to the conversation, or add it to a project's files. It is the whole playbook in one file of about 7,000 words, without the longer notes.
+Attach [nfx-startup-playbook.md](nfx-startup-playbook.md) to the conversation, or add it to a project's files. It contains the decision guides and source links. The longer notes are optional.
 
 ### Ask your agent to install it
 
@@ -131,13 +131,13 @@ Install the skill from https://github.com/benjang032/nfx-startup-playbook. Its A
 | File | What it holds |
 | --- | --- |
 | [SKILL.md](skills/nfx-startup-playbook/SKILL.md) | Instructions for the assistant: where to look and how to answer |
-| [references/](skills/nfx-startup-playbook/references/) | 13 topic files: the advice, checklists and numbers to copy, and where NFX disagrees with itself |
+| [references/](skills/nfx-startup-playbook/references/) | 13 guides to deciding what to do, what to test and when the advice applies |
 | [references/notes/](skills/nfx-startup-playbook/references/notes/) | 73 notes, one per video or set of clips: lessons, frameworks, what to do, and what to be careful about |
-| [references/notes-index.md](skills/nfx-startup-playbook/references/notes-index.md) | Every note with a one-line takeaway |
+| [references/notes-index.md](skills/nfx-startup-playbook/references/notes-index.md) | Searchable by speaker, topic, code and dates, with a takeaway for each note |
 | [references/reading-list.md](skills/nfx-startup-playbook/references/reading-list.md) | The essays NFX sets as further reading |
 | [nfx-startup-playbook.md](nfx-startup-playbook.md) | Everything except the notes, in one file |
 
-The assistant reads only what a question needs. About 300 tokens sit in every session. A typical answer then reads the instructions, one or two topic files and two to four notes, which is about 20,000 tokens.
+The assistant starts with the closest guide. For numbers, disputed claims and important decisions, it checks the supporting note and its limitations.
 
 | Topic | Question it answers |
 | --- | --- |
@@ -157,28 +157,21 @@ The assistant reads only what a question needs. About 300 tokens sit in every se
 
 ## How it was tested
 
-Four founder questions were answered with and without the skill, on Claude Sonnet. The questions and their pass checks are in [evals/](evals/).
+The [founder questions](evals/) test decisions and supporting evidence. Cases include correcting a revenue target, separating revenue from gross profit, interpreting a weak demand signal and distinguishing a local network effect from a durable advantage.
 
-| | With the skill | Without |
-| --- | --- | --- |
-| Checks passed | 23 of 23 | 9 of 23 |
-| Video links given | 62 | 0 |
-| Links that are not in the notes | 0 | none to check |
-
-In Claude Code the skill came up by itself on founder questions that never mention NFX, and stayed quiet on six unrelated ones, such as a Stripe set-up question. That was on Claude Sonnet. On Claude Haiku it came up for one question in three, so name it there.
-
-Run the same questions yourself with `claude plugin eval . -j 4`.
+Run `claude plugin eval . -j 4 --no-publish` to keep the report local. For a single pass with the plugin, add `--runs 1 --ablation none`.
 
 ## Read it with care
 
 - It is one firm's experience. Most numbers have no source, and nearly every example is a company that won.
 - NFX backs network effect companies and wants very large outcomes. A good smaller business fails many of these tests.
-- Most workshops were recorded between 2015 and 2019, though NFX uploaded them in 2026. Each note says when it was recorded.
+- Most workshops were recorded between 2015 and 2019, though NFX uploaded them in 2026. Notes distinguish recording dates, estimates and unknown dates from uploads. The [Network Effects course](https://products.nfx.com/en/articles/6576577-are-there-upcoming-seasons-of-nfx-masterclass) existed in 2022. [Speed launched in 2026](https://www.nfx.com/post/speed-masterclass-is-live).
+- Twenty videos have official transcripts and 78 have automatic captions. Five lack captions. C34, F6, F11, P14 and P15 cite related essays. P14 also distinguishes the request heard in the video from the extra criteria in the essay.
 - The notes are paraphrases, not transcripts. Lines marked "Editor's view" are the note-taker's judgement and not NFX's.
 
 ## Change it
 
-The notes in `skills/nfx-startup-playbook` are the source. After a change, run `python3 scripts/build.py`. It refreshes the contents list at the top of each long file, and rebuilds `nfx-startup-playbook.md` and the two ZIP files in `dist/`. Raise `version` in `plugin.json` and `.claude-plugin/plugin.json` so that people who installed it get the update.
+The notes in `skills/nfx-startup-playbook` are the source. After a change, run `python3 scripts/build.py`. It generates the index, refreshes contents lists, checks links, video codes and timestamps, and rebuilds `nfx-startup-playbook.md` and the two ZIP files in `dist/`. Run `python3 -B -m unittest discover -s scripts` after building to check both packages and the standalone guide. Raise `version` in `plugin.json` and `.claude-plugin/plugin.json` so that people who installed it get the update.
 
 Corrections are welcome. Open an issue or a pull request with the video link that shows what the talk says.
 

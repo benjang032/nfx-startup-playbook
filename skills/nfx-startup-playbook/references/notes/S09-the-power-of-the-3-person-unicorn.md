@@ -2,7 +2,7 @@
 title: The Power of the 3 Person Unicorn
 series: speed-masterclass
 episode: 9
-speakers: []
+speakers: [James Currier]
 video: https://youtu.be/llsqVsQrQog
 length: "5:57"
 code: S9
@@ -64,7 +64,6 @@ topics: [team, speed, ai]
 4. Before the next hire, ask whether a system could do the job, and whether this person could run several.
 
 ## Read with care
-- The speaker is not named in the video.
 - The company figures are a snapshot, given without dates or sources, and will be out of date. The talk introduces them as billion-dollar companies with 30 people or fewer, but gives only revenue and headcount, not valuations. ElevenLabs is listed with 50 people.
 - The prediction is described as made two years earlier. By the talk's own account, the companies near or past that mark had 10 to 30 people, not three.
 - The 90% agents figure and the six-month unicorn are predictions.

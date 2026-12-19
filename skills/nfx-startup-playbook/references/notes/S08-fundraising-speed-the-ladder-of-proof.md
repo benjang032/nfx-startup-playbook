@@ -28,7 +28,7 @@ topics: [fundraising, metrics, speed, retention]
   - 8. Track what would change your behaviour
   - 9. Start with the funnel and retention
   - 10. Name one north star metric, and say it is for now
-  - 11. Write down milestones, then halve them
+  - 11. Remove steps and shorten the timeline
   - 12. Move the big rocks before you expect numbers to move
   - 13. Think of fundraising as bonding people to your network
   - 14. Expect to pay more early and for stronger names
@@ -71,8 +71,8 @@ topics: [fundraising, metrics, speed, retention]
 ### 10. Name one north star metric, and say it is for now
 [10:14](https://youtu.be/YnSIGlMCgKo?t=614) One number shown everywhere points people and resources the same way. It should measure customer value, [10:54](https://youtu.be/YnSIGlMCgKo?t=654) be actionable and correlate directly with revenue. It can change, perhaps every three months. Tell the team it is temporary, so a change doesn't look like confusion.
 
-### 11. Write down milestones, then halve them
-[12:16](https://youtu.be/YnSIGlMCgKo?t=736) A milestone matters because it reduces risk and moves you up a rung. List them in a spreadsheet and make each one actionable and measurable. [13:01](https://youtu.be/YnSIGlMCgKo?t=781) Then cut the number in half on the way to rapid revenue growth, and cut the time in half too. He credits Elon Musk's cheaper rockets to removing steps and time.
+### 11. Remove steps and shorten the timeline
+[12:16](https://youtu.be/YnSIGlMCgKo?t=736) A milestone matters because it reduces risk and moves you up a rung. List them in a spreadsheet and make each one actionable and measurable. [13:01](https://youtu.be/YnSIGlMCgKo?t=781) Try to reach the same revenue goal with half as many milestones in half the time. He credits Elon Musk's cheaper rockets to removing steps and time.
 
 ### 12. Move the big rocks before you expect numbers to move
 [13:43](https://youtu.be/YnSIGlMCgKo?t=823) Get the right team together in person, plus a story that makes sense to you and a name. Get your own head right too: commit to speed, stay flexible, and stop worrying about how you look to others. [14:24](https://youtu.be/YnSIGlMCgKo?t=864) Then get a first customer, a clear ideal customer and a distribution channel. Some founders decide that two years of capital means no progress is needed for 18 months, and that belief is what stops them. Once the rocks are in place, iterate hard, even if launch is a year or two away.
@@ -128,11 +128,10 @@ topics: [fundraising, metrics, speed, retention]
 2. Build an investor list filtered to your stage, geography and profile.
 3. Start a daily stats email today, even with two numbers.
 4. Pick a north star metric for the next three months and tell the team when you'll review it.
-5. List your milestones to rapid revenue growth, then delete half.
+5. List the milestones to rapid revenue growth. Try removing half the steps and halving the time while keeping the revenue goal.
 6. Cut your pitch to eight minutes and take three questions into your next meeting.
 
 ## Read with care
-- The transcript only calls the speaker James. The surname comes from episode 7, where he gives it in what appears to be the same Stanford class.
 - The ladder and several charts are on slides. The order of rungs comes from his spoken list, so the slide may differ.
 - The investor counts, the 80% retention figure and the equity percentages are round illustrations, not data.
 - He knows many people say it is never too early to build investor relationships, and he disagrees. His reasons are that investors are no longer scarce and that firms like Sequoia and NFX can move within days.

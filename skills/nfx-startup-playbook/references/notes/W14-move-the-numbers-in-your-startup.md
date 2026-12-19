@@ -23,7 +23,7 @@ topics: [metrics, speed, fundraising, marketplaces, founder-psychology, team]
   - 3. In a marketplace, grow supply first
   - 4. Choose a number you can move that leads to the one investors want
   - 5. Turn off a business that cannot get big
-  - 6. Show demand waiting and money already flowing
+  - 6. Separate the waiting list from potential billings
   - 7. Build where you have unusual access
   - 8. Treat the demo day dash as practice, not theatre
   - 9. Fix the team before the numbers
@@ -59,8 +59,8 @@ topics: [metrics, speed, fundraising, marketplaces, founder-psychology, team]
 ### 5. Turn off a business that cannot get big
 [8:16](https://youtu.be/3vGIlKvLA4U?t=496) Ivy was growing 10 to 12% a month. NFX showed with numbers that it would never be large, and the founders shut it in week one. They had a new MVP up within three weeks, and signed up 20 interior designers.
 
-### 6. Show demand waiting and money already flowing
-[8:16](https://youtu.be/3vGIlKvLA4U?t=496) Ivy added an 800-name waiting list from Facebook ads, [8:57](https://youtu.be/3vGIlKvLA4U?t=537) for $1,600. Its 20 designers billed about $1.4M a year each, so $28M sat with its users. [9:39](https://youtu.be/3vGIlKvLA4U?t=579) That told investors each customer could be worth far more than a small fee. Three charts went up in the last six weeks: users, billings and waiting list.
+### 6. Separate the waiting list from potential billings
+[8:16](https://youtu.be/3vGIlKvLA4U?t=496) Ivy added an 800-name waiting list from Facebook ads, [8:57](https://youtu.be/3vGIlKvLA4U?t=537) for $1,600. Its 20 designers billed about $1.4M a year each, so $28M was potential annual volume if they routed every deal through Ivy. Actual processed volume is unspecified. [9:39](https://youtu.be/3vGIlKvLA4U?t=579) That told investors each customer could be worth far more than a small fee. Three charts went up in the last six weeks: users, billings and waiting list.
 
 ### 7. Build where you have unusual access
 [10:20](https://youtu.be/3vGIlKvLA4U?t=620) One team rented out baby gear because they were new parents. The founder had been a lawyer at Google, with lawyers across her family, so they switched to a network for lawyers paying lawyers. [11:41](https://youtu.be/3vGIlKvLA4U?t=701) Her contacts brought about 12 firms, 50 more on the waiting list, and first payments about three days before demo day. [11:00](https://youtu.be/3vGIlKvLA4U?t=660) He says investors avoid legal software because lawyers are slow, cheap and quick to sue, and each firm is a separate sale. A product that runs between firms gains a network effect.
@@ -136,6 +136,6 @@ topics: [metrics, speed, fundraising, marketplaces, founder-psychology, team]
 - **Speaker.** Nobody is named. In workshop 01 a speaker called James mentions his own talk, Hit It Hard, which is the clip played here [17:51](https://youtu.be/3vGIlKvLA4U?t=1071). Other transcripts identify him as James Currier.
 - **Unclear company facts.** He starts with Price Method, then corrects himself to Wheelhouse [0:42](https://youtu.be/3vGIlKvLA4U?t=42). It is not clear which one had $300,000 of GMV in 2015 and $10,000 in the bank [0:01](https://youtu.be/3vGIlKvLA4U?t=1). He first calls Outdoorsy "Wheelbase" [3:25](https://youtu.be/3vGIlKvLA4U?t=205), and its later raises are garbled [4:06](https://youtu.be/3vGIlKvLA4U?t=246). The legal company is captioned "head note" [9:39](https://youtu.be/3vGIlKvLA4U?t=579). The $18M and $50M seem to be year-four revenue.
 - **NFX tells its own wins.** There are no program failures, and no evidence beyond his word that the pivots caused the results.
-- **Potential is not revenue.** Editor's view: label the $28M as customers' billings, and say if a waiting list was bought with ads.
+- **Editor's view.** Label the $28M as customers' billings and disclose how the waiting list was acquired.
 - **Inflated forecasts.** He tells the $50M story as boldness, while saying everyone knew such figures were false [19:13](https://youtu.be/3vGIlKvLA4U?t=1153). Editor's view: show a large outcome with assumptions you can defend.
 - **Opinion.** His remarks on Apple staff [5:29](https://youtu.be/3vGIlKvLA4U?t=329), lawyers [11:00](https://youtu.be/3vGIlKvLA4U?t=660) and quick firing [13:02](https://youtu.be/3vGIlKvLA4U?t=782) are generalisations.

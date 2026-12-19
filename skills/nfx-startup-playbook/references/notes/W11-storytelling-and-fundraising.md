@@ -140,7 +140,7 @@ Use the answers to find out where you rank and whether you are moving forward. I
 | Ask | What it tells you |
 |---|---|
 | What do you like about this? | Gets them talking positively |
-| How would you describe it to your partners? | What they understood, and the words they will use. He says no firm invests unless all the partners agree |
+| How would you describe it to your partners? | What they understood, and the words they will use. The example firm needs agreement from all partners |
 | What concerns you? | How they see the risk |
 | What would make it a better business? | Ideas you can use |
 | What might I be missing that could make it fail? | Your blind spots |

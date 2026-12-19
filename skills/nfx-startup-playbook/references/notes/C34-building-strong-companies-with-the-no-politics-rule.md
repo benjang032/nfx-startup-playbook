@@ -13,7 +13,7 @@ topics: [team, leadership, speed]
 
 # Building Strong Companies with The No Politics Rule
 
-**Takeaway:** Politics starts when someone says different things to different people. Do not hire for it, bring it into the open every time, and hire people who argue hard but let go easily.
+**Takeaway:** For ordinary workplace disagreements, Currier encourages direct discussion and people who can argue for an idea and then let it go.
 
 The [video](https://youtu.be/ovT5tnUVrzI) has no captions, so this note has no timestamps. It uses the [essay](https://www.nfx.com/post/building-strong-companies-the-no-politics-rule) that the video reads aloud.
 
@@ -38,9 +38,10 @@ The best product builders have faith in it and still see how poor it is.
 
 1. Announce the rule to the team.
 2. Add the former-colleagues question to your interviews.
-3. Next time someone complains to you about a colleague, ask them to say it to that person.
+3. For routine disagreements, offer to help the people involved talk directly when safe.
+
+**Editor's view.** Preserve private reporting for harassment, misconduct, retaliation concerns and power imbalances. Never require confrontation.
 
 ## Read with care
 
 - **Evidence.** He draws on his time as a CEO and offers no data. The essay dates from July 2019.
-- **Editor's view.** Make an exception for harassment or misconduct. People must be able to report those privately.

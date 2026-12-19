@@ -29,7 +29,7 @@ Madhavan Ramanujam is a partner at the pricing firm Simon-Kucher and author of *
   - 7. Let a bad period push you to a better model
   - 8. How you charge often matters more than how much
   - 9. Do not default to per user per month
-  - 10. Do not give away the valuable 20%
+  - 10. Leave room to expand from free to paid
   - 11. Evernote: charge on the thing that marks a heavy user
   - 12. Etsy: match packages to different customers
   - 13. Sell benefits, not features
@@ -68,7 +68,7 @@ Madhavan Ramanujam is a partner at the pricing firm Simon-Kucher and author of *
 ### 9. Do not default to per user per month
 [20:02](https://youtu.be/p_8A4dxpJ2Y?t=1202) Teams pick it because it is familiar. [20:43](https://youtu.be/p_8A4dxpJ2Y?t=1243) Even a subscription needs the right metric to charge on. [21:24](https://youtu.be/p_8A4dxpJ2Y?t=1284) A flat subscription gives customers predictability but caps what you can earn, because price stops following usage.
 
-### 10. Do not give away the valuable 20%
+### 10. Leave room to expand from free to paid
 [22:04](https://youtu.be/p_8A4dxpJ2Y?t=1324) He says 20% of what you build carries 80% of the value. [22:45](https://youtu.be/p_8A4dxpJ2Y?t=1365) Startups build that part first and give it away as the MVP. They then labour over features worth only 20% more and have little left to sell. Before going freemium, design the step from free to paid, or cap free usage.
 
 ### 11. Evernote: charge on the thing that marks a heavy user
@@ -120,7 +120,7 @@ Madhavan Ramanujam is a partner at the pricing firm Simon-Kucher and author of *
 2. Ask the acceptable, expensive and prohibitive questions in each conversation, and log the numbers.
 3. Run the index question against a product your customers already buy.
 4. Write three or four fee structures that cost the customer the same, and see which they choose.
-5. List what your free plan includes, and check whether it gives away the valuable 20%.
+5. Identify the upgrade trigger and test whether the free experience leaves enough value to sell.
 6. Agree three non-price concessions to offer before any discount.
 7. Rewrite your pricing page as benefits.
 

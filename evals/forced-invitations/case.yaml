@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: forced-invitations
+expected_outcome: |
+  Computes 60/500 = 0.12 per original user over the week. Distinguishes sign-ups from ongoing use. Recommends testing removal or voluntary sharing and measuring downstream value before expanding. Grounds the forced invitation caution in W13.

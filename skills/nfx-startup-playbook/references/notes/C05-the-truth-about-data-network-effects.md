@@ -13,14 +13,14 @@ topics: [network-effects, defensibility]
 
 # The Truth About Data Network Effects
 
-**Takeaway:** Having a lot of data does not give you a data network effect. Test your product against six conditions, and if it fails, aim for data scale or for holding customers' data inside their daily operations.
+**Takeaway:** Having a lot of data does not give you a data network effect. Trace the feedback loop, then assess its strength against Waze. Breadth and workflow integration can also protect a business.
 
 ## Lessons
 
 ### 1. Assume your data is not a network effect until you have checked
 [0:00](https://youtu.be/53QZ78WtRck?t=0) Currier says a founder pitches him a company built on a data network effect about every week. When he digs in, the understanding is usually not there. Very little data creates one, and those that exist are usually not very strong. Data can still defend you in two other ways.
 
-### 2. Look for a loop that helps every user
+### 2. Look for a loop that helps other users
 [0:41](https://youtu.be/53QZ78WtRck?t=41) Usage produces data. The data improves something, typically an algorithm. The better product draws more users, who produce more data. Once that cycle speeds up, rivals struggle to compete.
 
 ### 3. Check whether more data keeps helping
@@ -40,7 +40,7 @@ topics: [network-effects, defensibility]
 
 ## Frameworks and checklists
 
-**Six conditions for a real data network effect, using Waze**
+**Six characteristics of a strong data network effect, using Waze**
 
 | Condition | Question to ask | Time |
 |---|---|---|

@@ -92,7 +92,6 @@ topics: [market, speed, positioning-and-language, fundraising]
 ## Read with care
 
 - **Recording date.** He says it is 2026 or 2027, so this is recent.
-- **Speaker.** He is not named in the video. James Currier is listed because other episodes in the series name him.
 - **Deck statistic.** The 3 minutes 44 seconds and the near two minutes on competition come with no source, sample or date.
 - **Unclear name.** One database is transcribed as "DealBook". It may be a different product.
 - **Slides.** The example map, the charts and the bottom-up calculation are only shown on screen. He says the calculation slide is made up.

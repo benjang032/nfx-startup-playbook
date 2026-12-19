@@ -13,7 +13,7 @@ topics: [network-effects, defensibility, virality, retention]
 
 # What Are Network Effects?
 
-**Takeaway:** You have a network effect when each new user makes the product more valuable to the other users. It is about keeping people and defending the business. Getting users cheaply is virality, which is a different thing.
+**Takeaway:** A network effect increases value for existing participants as others join. Virality occurs when users bring in more users. A product can have either or both.
 
 ## Lessons
 
@@ -36,7 +36,7 @@ topics: [network-effects, defensibility, virality, retention]
 [2:46](https://youtu.be/aoeal3ljnqw?t=166) He says companies with network effects at their core produced more than 70% of the value in tech. [3:29](https://youtu.be/aoeal3ljnqw?t=209) So ask how you could add them to your design. [6:13](https://youtu.be/aoeal3ljnqw?t=373) He calls this the fastest way to an iconic company, rather than raising a lot of money to buy scale or brand.
 
 ### 7. Do not confuse virality with a network effect
-[4:51](https://youtu.be/aoeal3ljnqw?t=291) Viral growth is existing users bringing new ones for free, for example by paying both sides $5 for a referral. [5:31](https://youtu.be/aoeal3ljnqw?t=331) Some apps on Facebook's platform grew by two and a half million people a day, yet had no staying power. A network effect keeps users, because a smaller network cannot offer them as much.
+[4:51](https://youtu.be/aoeal3ljnqw?t=291) Viral growth is existing users bringing new ones. His example pays both sides $5 per successful referral. [5:31](https://youtu.be/aoeal3ljnqw?t=331) Some apps on Facebook's platform grew by two and a half million people a day, yet had no staying power. A network effect keeps users, because a smaller network cannot offer them as much.
 
 ## Frameworks and checklists
 
@@ -65,6 +65,8 @@ topics: [network-effects, defensibility, virality, retention]
 4. Pick one feature that could make users valuable to each other, and design it ([3:29](https://youtu.be/aoeal3ljnqw?t=209)).
 
 ## Read with care
+
+- **Editor's view.** Count both rewards in acquisition cost. In this example the incentive alone costs $10 per referral.
 
 - **Count.** He says 15 network effects and expects more. A later NFX talk [maps 16](N03-mapping-out-the-16-network-effects.md).
 - **The 70% claim.** No source or method is given here. [Masterclass episode 1](N01-why-network-effects-are-mission-critical.md) says it is NFX's own tracking from 2012 to 2018. The fund invests in this idea, so it has a stake in it.

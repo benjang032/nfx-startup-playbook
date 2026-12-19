@@ -13,11 +13,11 @@ topics: [speed, founder-psychology, ai, fundraising, team]
 
 # Why VCs Want Startup Founders To Speed Up
 
-**Takeaway:** AI has made speed the entry price for a startup. Founders are mostly slowed by habits and fear, so treat the company as a run of experiments and launch at 80% ready.
+**Takeaway:** AI has raised the minimum pace. The best teams can still pull ahead by learning more quickly from what they ship.
 
 ## Lessons
 
-### 1. Treat speed as the cost of playing, not an advantage
+### 1. Recognise the higher baseline for speed
 [0:02](https://youtu.be/6iyk1BejDeM?t=2) AI has raised the pace of content, coding, marketing, support and decisions. The speaker says windows for new categories come every 14 years, and only fast founders will use this one.
 
 ### 2. Compare yourself with the fastest companies, not your last employer

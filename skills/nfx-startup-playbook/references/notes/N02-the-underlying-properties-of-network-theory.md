@@ -2,7 +2,7 @@
 title: The Underlying Properties Of Network Theory
 series: network-effects-masterclass
 episode: 2
-speakers: [not named in the video]
+speakers: [James Currier]
 video: https://youtu.be/0OldW_PvTdQ
 length: "26:34"
 code: N2
@@ -47,7 +47,7 @@ topics: [network-effects, marketplaces, virality, metrics, defensibility, retent
 [0:03](https://youtu.be/0OldW_PvTdQ?t=3) All network effects share one idea: each new user adds value for the others. But they behave differently, so how you design the product to grow them depends on the type.
 
 ### 2. Draw your network as nodes and links
-[0:45](https://youtu.be/0OldW_PvTdQ?t=45) Nodes can be people, devices or the sides of a marketplace. They can be equal, hierarchical or two-sided. [1:27](https://youtu.be/0OldW_PvTdQ?t=87) Links carry things such as money, status or information. Size is the number of nodes. Density is the number of links between them. He puts Spotify low and LinkedIn high. [2:48](https://youtu.be/0OldW_PvTdQ?t=168) Links can run one way (a Twitter influencer to readers) or both ways (Venmo payments).
+[0:45](https://youtu.be/0OldW_PvTdQ?t=45) Nodes can be people, devices or the sides of a marketplace. They can be equal, hierarchical or two-sided. [1:27](https://youtu.be/0OldW_PvTdQ?t=87) Links carry things such as money, status or information. Size is the number of nodes. He describes density in terms of links between them. He puts Spotify low and LinkedIn high. [2:48](https://youtu.be/0OldW_PvTdQ?t=168) Links can run one way (a Twitter influencer to readers) or both ways (Venmo payments).
 
 ### 3. Find the dense centre
 [2:08](https://youtu.be/0OldW_PvTdQ?t=128) Activity is uneven. On a Twitter-like network, 3% of people might write 90% of the posts. The core node and those closest to it form what NFX calls the white hot center.
@@ -110,10 +110,12 @@ topics: [network-effects, marketplaces, virality, metrics, defensibility, retent
 
 He says Facebook's value can be mapped to Metcalfe's law and comes out fairly close. [4:50](https://youtu.be/0OldW_PvTdQ?t=290)
 
-**Viral rate (K-factor):** invitations sent by existing users times the conversion rate of those invited, over a period of time. [22:09](https://youtu.be/0OldW_PvTdQ?t=1329)
+**Viral rate (K-factor).** Currier discusses invitations, conversion and delay. [22:09](https://youtu.be/0OldW_PvTdQ?t=1329)
 
 - 1.01 held for many days leads to geometric growth. [22:49](https://youtu.be/0OldW_PvTdQ?t=1369)
 - 3.0 was possible 10 to 15 years before the talk. His biggest case was a Facebook app adding 2 million people a day, helped by instant invites and one-click installs. He says those conditions are gone. He doubts you will pass 1.0 now, but says real talent and iteration could do it. [23:30](https://youtu.be/0OldW_PvTdQ?t=1410)
+
+**Editor's view.** Use average invitations per existing user × conversion rate, over a defined cycle. The [viral growth workshop](W13-viral-growth.md) spells out the denominator. [W13 6:53](https://youtu.be/Pi2xzXY0OX8?t=413) For density comparisons across groups of different sizes, divide actual links by possible links using the same direction convention.
 
 **Network description sheet:** node types, what links carry, direction, size, density [0:45](https://youtu.be/0OldW_PvTdQ?t=45); identity type [7:38](https://youtu.be/0OldW_PvTdQ?t=458); similar or varied users [8:18](https://youtu.be/0OldW_PvTdQ?t=498); where value flattens [9:40](https://youtu.be/0OldW_PvTdQ?t=580); harder side [11:43](https://youtu.be/0OldW_PvTdQ?t=703); congestion and pollution risks [14:31](https://youtu.be/0OldW_PvTdQ?t=871); multi-tenanting [17:16](https://youtu.be/0OldW_PvTdQ?t=1036); disintermediation [18:40](https://youtu.be/0OldW_PvTdQ?t=1120).
 
@@ -129,7 +131,6 @@ He says Facebook's value can be mapped to Metcalfe's law and comes out fairly cl
 
 ## Read with care
 
-- The speaker is not named in the video.
 - Uploaded 2026-12-03 but clearly recorded earlier. Web3 is treated as the next wave and Twitter still has its old name. The viral benchmarks are older still.
 - The medical example moves between kidney disease and kidney cancer. Treat its numbers as an illustration.
 - The preference for real identity is described as a tendency they have seen, with a guess that Web3 would follow it.

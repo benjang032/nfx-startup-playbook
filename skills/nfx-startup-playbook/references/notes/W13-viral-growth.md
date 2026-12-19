@@ -13,7 +13,7 @@ topics: [virality, metrics, onboarding, retention, network-effects, positioning-
 
 # Viral Growth
 
-**Takeaway:** Design the product so it feels incomplete until the user brings someone else, then measure and improve each step of that loop. You do not need exponential growth: each user bringing 0.3 to 0.4 of another lowers acquisition cost enough to beat rivals who buy every customer.
+**Takeaway:** Test sharing where another participant makes the product more useful. Check retention first. Measure invitations, conversions and time per cycle. Even modest referrals can lower acquisition costs.
 
 ## Contents
 
@@ -23,7 +23,7 @@ topics: [virality, metrics, onboarding, retention, network-effects, positioning-
   - 3. Put effort into virality only where it fits
   - 4. Know your K factor and what it is made of
   - 5. Value a K below 1
-  - 6. Make the product feel broken until people invite
+  - 6. Find a moment where inviting someone improves the product
   - 7. Ask for the invite early, unless value takes time
   - 8. Shorten the time each loop takes
   - 9. Check that the loop survives past the first rounds
@@ -66,8 +66,8 @@ topics: [virality, metrics, onboarding, retention, network-effects, positioning-
 ### 5. Value a K below 1
 [17:14](https://youtu.be/Pi2xzXY0OX8?t=1034) K above 1 is very rare, and James has hardly seen it in recent years. A K of 0.3 to 0.4 still cuts acquisition cost. Rivals without it cannot afford their customers, or raise so much that they get diluted [17:56](https://youtu.be/Pi2xzXY0OX8?t=1076). Add ads on top of even 0.2 to 0.4 and they go much further [41:47](https://youtu.be/Pi2xzXY0OX8?t=2507). Cutting cost or lifting revenue by 30 to 50% can matter a lot [47:56](https://youtu.be/Pi2xzXY0OX8?t=2876).
 
-### 6. Make the product feel broken until people invite
-[22:40](https://youtu.be/Pi2xzXY0OX8?t=1360) This is James's line for shaking founders out of single-player thinking: "Break the product, make it broken until they invite." Ask where in the experience a person needs someone else [7:35](https://youtu.be/Pi2xzXY0OX8?t=455). Plant the idea in the first ad or email they see. Examples:
+### 6. Find a moment where inviting someone improves the product
+[22:40](https://youtu.be/Pi2xzXY0OX8?t=1360) Currier uses deliberately provocative language to help founders imagine a multiplayer product. [7:35](https://youtu.be/Pi2xzXY0OX8?t=455) Find a task that needs someone else. [21:19](https://youtu.be/Pi2xzXY0OX8?t=1279) The workshop contrasts a website builder that blocked progress until people invited friends. [21:59](https://youtu.be/Pi2xzXY0OX8?t=1319) It reached about 20M registered users with little actual usage. Examples of natural sharing follow.
 - Birthday Alarm asked you to add your birthday to a friend's list. To get your own list, you had to send it to your friends [26:46](https://youtu.be/Pi2xzXY0OX8?t=1606).
 - In an invoicing tool, automatic payment and tracking work only if your customer signs up [27:27](https://youtu.be/Pi2xzXY0OX8?t=1647).
 - E-signature products used to make inviting people step one, as Michael recalls it [28:09](https://youtu.be/Pi2xzXY0OX8?t=1689).
@@ -101,7 +101,7 @@ Michael notes that some people prefer building for one user first. That may suit
 [11:44](https://youtu.be/Pi2xzXY0OX8?t=704) It changes the language and the functionality of the product, so product leads and the CEO must believe in it. The first version usually fails, and it may need four or five months of iteration [13:05](https://youtu.be/Pi2xzXY0OX8?t=785). Teams that do not know this stop early and go back to ads.
 
 ### 15. Match the invite to a motive, and always protect status
-[29:30](https://youtu.be/Pi2xzXY0OX8?t=1770) When Candex started using the word compliance with Fortune 500 companies, its viral factor doubled, because people wanted to be safe and help colleagues be safe. Michael ranks safety and money among the strongest motives [30:11](https://youtu.be/Pi2xzXY0OX8?t=1811). James adds that status matters every time. People will not send anything that lowers their standing.
+[29:30](https://youtu.be/Pi2xzXY0OX8?t=1770) Candex's viral factor doubled after it introduced compliance language. [30:11](https://youtu.be/Pi2xzXY0OX8?t=1811) Michael discusses safety, money and status. People avoid sending something that lowers their standing.
 
 ### 16. Reframe the invite when people feel unsure or embarrassed
 [31:32](https://youtu.be/Pi2xzXY0OX8?t=1892) Changing the words can change behavior:
@@ -159,8 +159,8 @@ Michael notes that some people prefer building for one user first. That may suit
 | Probably not suited | Stuck under 0.1 after repeated tries | [41:47](https://youtu.be/Pi2xzXY0OX8?t=2507) |
 | Time to iterate | Four to five months | [13:05](https://youtu.be/Pi2xzXY0OX8?t=785) |
 
-**Basics for any product**
-- Break it until they invite [22:40](https://youtu.be/Pi2xzXY0OX8?t=1360)
+**When collaboration creates value**
+- Invite at the shared task and check retention [21:19](https://youtu.be/Pi2xzXY0OX8?t=1279) [22:40](https://youtu.be/Pi2xzXY0OX8?t=1360)
 - Make onboarding quick and reduce friction in sharing [24:02](https://youtu.be/Pi2xzXY0OX8?t=1442)
 - Remove steps and set defaults [25:25](https://youtu.be/Pi2xzXY0OX8?t=1525)
 - Write about the user [26:05](https://youtu.be/Pi2xzXY0OX8?t=1565)
@@ -179,7 +179,7 @@ Michael notes that some people prefer building for one user first. That may suit
 ## Do this
 1. Agree with your investors the growth rate and payback you need over the next 12 months.
 2. Calculate K from share inviting, invites each and conversion. Add the days per cycle.
-3. Find the moment your product is worse alone, and move the invite there.
+3. If the product works better with others, test an invitation there. Track retained users alongside registrations.
 4. Rewrite the invite around one motive, and check that sending it raises the sender's status.
 5. Collapse onboarding to one page by copying the best example you can find.
 6. Model virality against your next best growth tactic before committing months to it.

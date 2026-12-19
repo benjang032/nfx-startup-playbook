@@ -2,7 +2,7 @@
 title: "Sector Analysis: Network Effects In TechBio"
 series: network-effects-masterclass
 episode: 10
-speakers: [Omri (surname not given)]
+speakers: [Omri Amirav-Drory]
 video: https://youtu.be/Ery-n1hzkCI
 length: "8:44"
 code: N10

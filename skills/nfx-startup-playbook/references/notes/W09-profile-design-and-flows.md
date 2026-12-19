@@ -105,7 +105,9 @@ topics: [virality, retention, network-effects, positioning-and-language, onboard
 
 - **Show any activity on the platform**, not just on this page. [48:14](https://youtu.be/HHoe8lFtQ7I?t=2894)
 - **Hide empty modules.** Never show a grid of blank faces. Add the module once you have the data. [48:14](https://youtu.be/HHoe8lFtQ7I?t=2894)
-- **Import content** to fill the gap, then phase it out as real activity arrives. [47:33](https://youtu.be/HHoe8lFtQ7I?t=2853)
+- The speaker suggests using fabricated content temporarily. [47:33](https://youtu.be/HHoe8lFtQ7I?t=2853)
+
+**Editor's view.** Keep the display honest. Hide empty modules, show real activity or clearly label demonstrations.
 
 ### 15. Notify people about everything while you are small
 [26:01](https://youtu.be/HHoe8lFtQ7I?t=1561) At 100, 1,000 or 10,000 users, email on every event. He admits it is a bit spammy, but says people will not see it as spam if the wording is right and they find value. [26:43](https://youtu.be/HHoe8lFtQ7I?t=1603) An attendee says two colleagues ignored a FounderDating invitation until repeated emails warned it would be withdrawn. It worked, even with a $50 membership fee. [27:24](https://youtu.be/HHoe8lFtQ7I?t=1644) A friend of his got 24 emails in 10 days from a food company and loved them, because she loves food. [28:04](https://youtu.be/HHoe8lFtQ7I?t=1684) Another attendee has not bought from Thrive Market or unsubscribed from its frequent emails, and feels more at ease with the brand.

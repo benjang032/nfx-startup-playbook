@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The response concludes that the product as described has no real network effect, because a new trainer joining does not make it better for the other trainers.
+The response finds insufficient evidence for a network effect. A trainer joining has no demonstrated benefit to other trainers or clients of other trainers in this product.

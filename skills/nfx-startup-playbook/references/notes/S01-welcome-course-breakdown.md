@@ -2,7 +2,7 @@
 title: Welcome & Course Breakdown
 series: speed-masterclass
 episode: 1
-speakers: []
+speakers: [James Currier]
 video: https://youtu.be/8_lKiSS2JDI
 length: "2:20"
 code: S1
@@ -37,4 +37,4 @@ topics: [speed, founder-psychology, team, ai, idea-selection]
 3. Ask whether the idea you are moving fast on is the right one.
 
 ## Read with care
-This is a two-minute trailer: claims with no evidence or numbers. The speaker is not named.
+This is a two-minute trailer: claims with no evidence or numbers.

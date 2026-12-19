@@ -141,7 +141,7 @@ Execution, market demand, legal, product, technology, competition, financing and
 
 | Type | Typical time |
 |---|---|
-| Network | 24 hours or two years [44:38](https://youtu.be/HKcpc9r3AR8?t=2678) |
+| Network | 24 hours to two years [44:38](https://youtu.be/HKcpc9r3AR8?t=2678) |
 | Marketplace | About two years [45:19](https://youtu.be/HKcpc9r3AR8?t=2719) |
 | Market network | Three months to two years [45:19](https://youtu.be/HKcpc9r3AR8?t=2719) |
 

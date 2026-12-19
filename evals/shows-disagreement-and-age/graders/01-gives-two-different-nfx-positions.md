@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The response gives two different NFX positions on building investor relationships before a raise and says that they conflict.
+The response contrasts avoiding a long fundraising courtship with preparing and maintaining targeted relationships in advance. It explains when these positions apply.

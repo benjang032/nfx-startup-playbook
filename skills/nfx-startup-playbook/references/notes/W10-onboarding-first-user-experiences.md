@@ -38,13 +38,13 @@ FUE below means first user experience.
   - 16. Put your own prompt before the system prompt
   - 17. Be more assertive than feels comfortable
   - 18. Fill things in, so people edit rather than add
-  - 19. Use a waiting list only for something everybody needs
+  - 19. Check whether a waiting list fits broad existing demand
   - 20. Show progress
   - 21. Win a small commitment early, ideally by having them name or pick something
   - 22. Tell people the price up front
   - 23. Ask what they came for, then change the path
   - 24. Never drop someone into an empty room
-  - 25. Treat the home screen and the homepage as different jobs
+  - 25. Distinguish onboarding, the returning user's home screen and the public homepage
   - 26. To change retention, go back and change the FUE
   - 27. Be where your users already are
 - Frameworks and checklists
@@ -109,7 +109,7 @@ FUE below means first user experience.
 ### 18. Fill things in, so people edit rather than add
 [24:44](https://youtu.be/AUxoZyxMdk8?t=1484) Life360 used YesGraph to guess family members and pre-ticked 10 people. Invites averaged 4, against 2.2 without. [25:24](https://youtu.be/AUxoZyxMdk8?t=1524) Roll named a specific friend and how many of his friends had joined. [26:05](https://youtu.be/AUxoZyxMdk8?t=1565) Editing is much easier than adding. Tools such as YesGraph help you choose whom to suggest. Direct Facebook invites had already ended.
 
-### 19. Use a waiting list only for something everybody needs
+### 19. Check whether a waiting list fits broad existing demand
 [26:46](https://youtu.be/AUxoZyxMdk8?t=1606) His answer is probably not. [27:27](https://youtu.be/AUxoZyxMdk8?t=1647) Mailbox worked because a video had already gone viral and the words were excellent: reserve, spot in line, tell your friends. [28:08](https://youtu.be/AUxoZyxMdk8?t=1688) It showed how many people were behind you, which felt like status. [28:48](https://youtu.be/AUxoZyxMdk8?t=1728) The invite button said next, not invite. Operator copied it and let people who shared skip ahead, [29:28](https://youtu.be/AUxoZyxMdk8?t=1768) with modest results. Gmail had done it in 2004, and it suits universal needs like email. Limiting invites to five or ten also signals scarcity, but he calls the whole approach overdone. [30:10](https://youtu.be/AUxoZyxMdk8?t=1810) [30:52](https://youtu.be/AUxoZyxMdk8?t=1852) Fab stacked priority access and member levels, [31:33](https://youtu.be/AUxoZyxMdk8?t=1893) grew fast, then died.
 
 ### 20. Show progress
@@ -127,7 +127,7 @@ FUE below means first user experience.
 ### 24. Never drop someone into an empty room
 [38:21](https://youtu.be/AUxoZyxMdk8?t=2301) An empty product gives nobody a reason to join. Ways to fill it are listed below.
 
-### 25. Treat the home screen and the homepage as different jobs
+### 25. Distinguish onboarding, the returning user's home screen and the public homepage
 [44:37](https://youtu.be/AUxoZyxMdk8?t=2677) The first screen sets meaning in 5 to 12 words and makes people feel good. The home screen is for usefulness and retention. [45:17](https://youtu.be/AUxoZyxMdk8?t=2717) Fix the first or nobody reaches the second.
 
 [45:57](https://youtu.be/AUxoZyxMdk8?t=2757) The website homepage is mainly for investors, journalists and possible hires. [46:38](https://youtu.be/AUxoZyxMdk8?t=2798) About 90% of users arrive through landing pages built for each channel, so optimise those. Stop team fights over the homepage.
@@ -142,7 +142,7 @@ FUE below means first user experience.
 
 **Typical FUE order** ([5:27](https://youtu.be/AUxoZyxMdk8?t=327)): first screen, learn flow, create account, permissions, invite or broadcast.
 
-**Better order, assembled here from his examples:** promise, do or choose something real, see a result about yourself, create account, permission at the point of use, invite.
+**Editor's view.** One sequence drawn from his examples is to make a promise, let someone choose or do something real, show the result, then request an account. Test permission timing and offer an invitation where relevant.
 
 **Account fields** ([16:32](https://youtu.be/AUxoZyxMdk8?t=992)): email; phone if mobile; Facebook or Google for the photo; a pseudonym if needed; password. Keep it short.
 

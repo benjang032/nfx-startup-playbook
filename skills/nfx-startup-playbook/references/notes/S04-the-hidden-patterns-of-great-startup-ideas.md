@@ -157,8 +157,7 @@ topics: [idea-selection, market, network-effects, founder-psychology, team, spee
 ## Read with care
 
 - **Recording date.** The upload is 2026, but this is an older Stanford talk. He describes generative AI's price drop as the last eight months, and return-to-office as still being argued over. It is probably from late 2022 or 2023. Its AI timing advice is dated.
-- **Speaker.** He is not named here. Other episodes in the series name James Currier, and the company stories match episode 5.
-- **Numbers that do not fit.** 68 of 75 bad ideas is about 91%, not the 65% he gives for mediocre ideas. One may describe that Stanford group and the other all the ideas he sees, but he does not say. The Mafia Wars figures multiply to over $200 million a day, which cannot be right. The unit or number may be misspoken.
+- **Editor's view.** His judgement of one Stanford group (68 of 75) and his broader estimate of mediocre ideas (65%) have different bases. Keep them separate. The Mafia Wars figures multiply to over $200 million a day, which cannot be right. The unit or number may be misspoken.
 - **The unicorn claim.** He cites eight unicorns from 75 accelerator companies as proof the method works ([15:18](https://youtu.be/My02IkUg7Ug?t=918)). He gives no names, dates or comparison group.
 - **Asserted without a source here.** The network-effects share of value, the sevenfold Bay Area advantage, the Google and AltaVista comparison, and the African networks story, which he tells from memory.
 - **Unclear wording.** He corrects himself to name the FTC as the Prosper regulator. It was probably the SEC, so check before repeating it. The PayPal line about sending money across "trios" looks misheard.

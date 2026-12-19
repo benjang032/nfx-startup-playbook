@@ -24,13 +24,13 @@ Read `skills/nfx-startup-playbook/SKILL.md` and follow it. It says which file to
 ## If you were asked to change the repo
 
 - The notes in `skills/nfx-startup-playbook/references` are the source. `nfx-startup-playbook.md` and `dist/` are built from them, so never edit those by hand.
-- Run `python3 scripts/build.py` after any change to the skill. It refreshes the contents list at the top of each long file and rebuilds the single file and the ZIPs.
-- Raise `version` in both `plugin.json` and `.claude-plugin/plugin.json` for a change people should receive. The build fails if the two differ.
-- Check the result with `claude plugin validate --strict .` and run the questions in `evals/` with `claude plugin eval . -j 4`.
+- Run `python3 scripts/build.py` after any change to the skill. It generates the note index, checks citations, refreshes contents lists and rebuilds the standalone guide and ZIPs. Run `python3 -B -m unittest discover -s scripts` against the result.
+- Raise `version` in both `plugin.json` and `.claude-plugin/plugin.json` for a change people should receive. The build fails if the two differ. For a release, build and test from the tagged commit. Give later changes a new version and leave existing assets intact.
+- Check the result with `claude plugin validate --strict .` and run the questions in `evals/` with `claude plugin eval . -j 4 --no-publish`.
 
 Rules for the notes:
 
-- Every point keeps its link to the moment in the video. Add a point only with a link you have checked against the video.
+- Check each claim against its linked passage. For a clip without captions, cite the related essay directly and distinguish anything verified from the audio. Never invent a timestamp.
 - The notes paraphrase. They do not quote the speakers, and the repo holds no transcripts.
 - A line that is the note-taker's judgement starts with "Editor's view".
 - Each note's header gives `recorded` as well as `published`, because many talks were uploaded years after they were given.

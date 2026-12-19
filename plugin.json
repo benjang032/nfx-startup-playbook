@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "nfx-startup-playbook",
-  "version": "1.0.0",
-  "description": "NFX's startup advice from 103 masterclass and workshop videos, sorted by the question a founder is facing, with a link to the moment in the video for every point. Unofficial notes.",
+  "version": "1.1.0",
+  "description": "Unofficial guide to 103 NFX startup videos. Get a recommendation, a practical test and links to the relevant video passages or essays.",
   "author": {
     "name": "Ben J",
     "url": "https://github.com/benjang032"
@@ -23,7 +23,7 @@
       "interface": {
         "displayName": "NFX Startup Playbook",
         "shortDescription": "NFX's startup advice, linked to the source",
-        "longDescription": "Answers startup questions from notes on 103 NFX masterclass and workshop videos, with a link to the moment in the video for every point. Unofficial notes, not made by NFX.",
+        "longDescription": "Use 13 decision guides to review a pitch, choose a price or test a growth strategy. Includes timestamped references for 98 NFX videos and related essays for five clips without captions.",
         "developerName": "Ben J",
         "category": "Productivity",
         "capabilities": [

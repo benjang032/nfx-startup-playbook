@@ -54,11 +54,11 @@ Gigi Levy-Weiss. [0:00](https://youtu.be/dCH_ArYlUtI?t=0) At an early stage he t
 ### 13. Break the growth line down before they ask
 Pete Flint. [0:00](https://youtu.be/NW9-puQFLqg?t=0) A rising chart only leads to the next question. Show cohorts, growth by channel, organic against paid, and retained growth. [0:42](https://youtu.be/NW9-puQFLqg?t=42) Giving the parts up front is more efficient.
 
-### 14. Track a few exact metrics every day
-Gigi Levy-Weiss. [Video](https://youtu.be/vbH9iXojmxw), [essay](https://www.nfx.com/post/how-vcs-see-your-kpis). Past seed stage, especially for consumer companies, he often asks for the daily report. If it does not exist or takes days to send, he ends the conversation. Twenty metrics is far too many. One is a problem too. At one marketplace, staff disagreed on what "7 day retention" meant, so write definitions down and use industry standards.
+### 14. Show how you track traction
+Gigi Levy-Weiss asks for the actual report or dashboard in the [2018 video](https://youtu.be/vbH9iXojmxw). The [July 2019 essay](https://www.nfx.com/post/how-vcs-see-your-kpis) adds a specific post-seed filter. Especially for consumer businesses, he may end the conversation if a daily report is unavailable or takes days to send. Define metrics precisely and choose a small set.
 
 ### 15. Know your rung on the ladder of proof
-James Currier. [Video](https://youtu.be/p75wddxgBqQ), [essay](https://www.nfx.com/post/ladder-of-proof). Each rung is a sign of risk or success. Strong rungs, such as rapid growth, a great team or paying customers, can make an investor overlook lower ones. Investors weigh rungs differently. Know where you are, what comes next and how to say it. Use the ladder to test your own belief in the idea too.
+James Currier. The [video](https://youtu.be/p75wddxgBqQ) has no captions. In the [2019 essay](https://www.nfx.com/post/ladder-of-proof), each rung signals risk or success. Strong growth, a great team or paying customers may outweigh weaker evidence elsewhere. Investors weight the rungs differently. Identify the next proof point and test your own conviction too.
 
 ### 16. Turn a rejection into a later yes
 Pete Flint. [0:00](https://youtu.be/GhoabBsknxQ?t=0) Ask for explicit reasons, reach the milestones, then go back and say what has changed. [0:43](https://youtu.be/GhoabBsknxQ?t=43) Email progress once a quarter, for example, focused on that investor's concerns. If first contact went well and you were just too early, your chances rise substantially.
@@ -67,11 +67,11 @@ Pete Flint. [0:00](https://youtu.be/GhoabBsknxQ?t=0) Ask for explicit reasons, r
 
 **Six answers for the intro deck** ([0:41](https://youtu.be/M3wcS_oLqw4?t=41) to [4:08](https://youtu.be/M3wcS_oLqw4?t=248))
 1. Market and exact target customer, such as HR managers in Fortune 500 companies.
-2. Traction: team, advisers, beta, users, retained users, revenue.
-3. Business model: price, frequency, payer, margin, acquisition cost and lifetime value.
-4. Team: background, time working together, headcount and location, which many forget.
-5. Competition: all of it, and why you are better.
-6. Size in five years: revenue, costs, margin and customers, without fine detail.
+2. Traction can include a team, advisers, a beta, active users, retention and revenue. [P1 1:23](https://youtu.be/M3wcS_oLqw4?t=83)
+3. Explain price, frequency, payer, margin, acquisition cost and lifetime value. [P1 1:23](https://youtu.be/M3wcS_oLqw4?t=83) [P1 2:04](https://youtu.be/M3wcS_oLqw4?t=124)
+4. Give the team's background, time working together, headcount and location. [P1 2:04](https://youtu.be/M3wcS_oLqw4?t=124) [P1 2:46](https://youtu.be/M3wcS_oLqw4?t=166)
+5. Show the full competitive landscape and why you can win. [P1 2:46](https://youtu.be/M3wcS_oLqw4?t=166)
+6. Estimate revenue, costs, margin and customer count in five years. [P1 3:27](https://youtu.be/M3wcS_oLqw4?t=207)
 
 **One-liner** ([0:41](https://youtu.be/XpX3IAkjurs?t=41), [1:24](https://youtu.be/XpX3IAkjurs?t=84)): We are building [thing] for [whom]. It is better because [secret sauce]. They buy it because [time saved or revenue gained].
 
@@ -89,8 +89,8 @@ Pete Flint. [0:00](https://youtu.be/GhoabBsknxQ?t=0) Ask for explicit reasons, r
 
 ## Read with care
 
-- **They disagree.** Levy-Weiss is tired of analogies, while Currier likes them. Flint counts cultural acceptance as a timing factor, while Currier ranks changing attitudes last. Team is first for Levy-Weiss and last for Flint.
-- **Essay text.** Clips 14 and 15 have no captions. Their lessons come from July 2019 essays. The metrics essay covers the same topic but is not the video's text.
+- **Different questions.** Levy-Weiss has heard too many analogies. Currier accepts them. Flint includes cultural readiness when judging timing. Currier ranks attitude changes below traction as pitch evidence. Levy-Weiss names the team among three screening criteria. Flint describes the order in which he reads a deck.
+- **Essay text.** Clips 14 and 15 have no captions. The request for the actual dashboard was checked against clip 14's audio. The daily reporting criteria and the ladder summary come from July 2019 essays.
 - **Missing detail.** The full list of ladder rungs is not in the saved essay text.
 - **Mismatch.** The description of clip 2 talks about citing an investor's past work, but the clip does not.
 - **Unclear captions.** The wording of the first question investors ask in clip 13 is garbled, and so is one word about the first contact in clip 16.

@@ -2,7 +2,7 @@
 title: Network Bonding Theory
 series: network-effects-masterclass
 episode: 5
-speakers: [not named in the video]
+speakers: [James Currier]
 video: https://youtu.be/YtB-0E9EaHs
 length: "20:35"
 code: N5
@@ -129,7 +129,6 @@ topics: [network-effects, defensibility, team, fundraising, retention]
 
 ## Read with care
 
-- The speaker is not named in the video.
 - Uploaded 2026-12-03 but recorded earlier. He places Messi's move to PSG within the last couple of years and expects NFTs to spread well beyond art.
 - The predictions about tokens and NFTs in almost all network businesses are opinion, on a horizon of 10 to 20 years. Editor's view: do not plan on them.
 - The equity percentages and round sizes are illustrations, not benchmarks. The Messi token sum (2 million tokens going from €4 to €8) is a hypothetical.

@@ -2,7 +2,7 @@
 title: Your Life is Driven by Network Effects
 series: network-effects-masterclass
 episode: 8
-speakers: [James (surname not given)]
+speakers: [James Currier]
 video: https://youtu.be/kX46GNqeAI8
 length: "14:36"
 code: N8
@@ -13,7 +13,7 @@ topics: [network-effects, founder-psychology, team]
 
 # Your Life is Driven by Network Effects
 
-**Takeaway:** The people around you decide what information you see, and that shapes your choices. Pick your networks on purpose, above all your city and the people you work with.
+**Takeaway:** The people around you influence what information you see, and that shapes your choices. Pick your networks on purpose, above all your city and the people you work with.
 
 ## Contents
 
@@ -115,7 +115,7 @@ topics: [network-effects, founder-psychology, team]
 3. For your next big decision, write down which network it will place you in ([3:33](https://youtu.be/kX46GNqeAI8?t=213)).
 4. Keep a dinner near six people if you want everyone to talk one to one ([4:14](https://youtu.be/kX46GNqeAI8?t=254)).
 5. Pick one relationship to deepen. Arrange to meet in person and often ([4:55](https://youtu.be/kX46GNqeAI8?t=295)).
-6. Ask job candidates how they will decide, and listen for whether they talk about people ([13:50](https://youtu.be/kX46GNqeAI8?t=830)).
+6. When choosing your next job, assess the people you would work with ([13:50](https://youtu.be/kX46GNqeAI8?t=830)).
 
 ## Read with care
 

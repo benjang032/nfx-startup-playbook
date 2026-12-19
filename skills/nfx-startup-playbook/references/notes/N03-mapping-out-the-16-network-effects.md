@@ -2,7 +2,7 @@
 title: Mapping Out The 16 Network Effects
 series: network-effects-masterclass
 episode: 3
-speakers: [not named in the video]
+speakers: [James Currier]
 video: https://youtu.be/0RbJWCb9XRc
 length: "22:47"
 code: N3
@@ -117,7 +117,7 @@ The 16 in the order given. He ranks the first four by strength and calls 12 to 1
 
 ## Read with care
 
-- The speaker is not named. The map he refers to is a visual that the transcript does not show.
+- The map he refers to is a visual that the transcript does not show.
 - Uploaded 2026-12-03, recorded earlier. He puts Apple at a trillion or two, says fax survives in the 2020s, and describes Ethereum and Avalanche courting developers as happening now.
 - The strength ranking is NFX's judgement. No measurements are given.
 - The Comcast customer score claim is hedged by the speaker, and the view that Netflix recommendations added little is only asserted.

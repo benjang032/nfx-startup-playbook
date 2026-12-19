@@ -13,7 +13,31 @@ topics: [fundraising, idea-selection, defensibility, team, founder-psychology, s
 
 # What I Wish I Knew as a Scientist-Founder
 
-**Takeaway:** A venture fund backs you only if your company alone could return the whole fund. Show that it is big enough, hard to copy and led by excellent people before you explain any science.
+**Takeaway:** Amirav-Drory screens for a company that could return his fund. Show how it could reach scale, why it is defensible and why this team can deliver.
+
+## Contents
+
+- Lessons
+  - 1. Learn how investors are paid before you pitch them
+  - 2. Separate angels from funds
+  - 3. Understand why a fund needs a huge outcome
+  - 4. A safe, modest return does not interest a venture fund
+  - 5. Show the size with a simple multiplication, at the start of the deck
+  - 6. Aim for pricing power
+  - 7. Assume ten other teams have your idea
+  - 8. A vague no may be about your team
+  - 9. Build on your strength instead of patching weaknesses
+  - 10. Open with who you are, then the problem, then the science
+  - 11. Know what research training gives you, and what it does not
+  - 12. Start the company yourself
+  - 13. If you believe in it and still cannot raise, change the pitch or the person pitching
+  - 14. Easy to start often means hard to defend
+  - 15. Start only if you feel you have to
+  - 16. Go where discoveries happen, and claim the rights quickly
+  - 17. Use grants for research, then raise in steps
+- Frameworks and checklists
+- Do this
+- Read with care
 
 ## Lessons
 
@@ -30,7 +54,7 @@ topics: [fundraising, idea-selection, defensibility, team, founder-psychology, s
 [6:55](https://youtu.be/vRP6sGyrBls?t=415) He would turn down a guaranteed five times return. On $5 million that is $25 million, which barely moves a $450 million fund. He prefers a 10% chance of a multi-billion dollar company, and accepts that 90% of such bets fail.
 
 ### 5. Show the size with a simple multiplication, at the start of the deck
-[8:19](https://youtu.be/vRP6sGyrBls?t=499) The best restaurant in Berkeley is a good business but not a venture one. Funds invest in years one to three and need the money back by year ten. [9:01](https://youtu.be/vRP6sGyrBls?t=541) Multiply what you sell by its price and its gross margin, and show at least $100 million a year. [9:42](https://youtu.be/vRP6sGyrBls?t=582) Do not claim 1% of a huge market. Then explain how it grows from there. [10:22](https://youtu.be/vRP6sGyrBls?t=622) This belongs on slide one or two, because without it investors stop caring.
+[8:19](https://youtu.be/vRP6sGyrBls?t=499) He asks whether the business could reach venture scale within a fund's life. [9:01](https://youtu.be/vRP6sGyrBls?t=541) His example is $100M in annual revenue at a 10× revenue multiple. [9:42](https://youtu.be/vRP6sGyrBls?t=582) He also includes gross margin in the multiplication. Show how the business could grow from the bottom up. [10:22](https://youtu.be/vRP6sGyrBls?t=622) He wants this on slide one or two.
 
 ### 6. Aim for pricing power
 [10:22](https://youtu.be/vRP6sGyrBls?t=622) Customers love competition and founders should not. [11:04](https://youtu.be/vRP6sGyrBls?t=664) Airlines sell the same seat, so they cannot set prices. A position nobody can copy lets you do so. In software he looks for network effects. [11:46](https://youtu.be/vRP6sGyrBls?t=706) In biology it is mostly intellectual property.
@@ -77,13 +101,15 @@ topics: [fundraising, idea-selection, defensibility, team, founder-psychology, s
 
 **Exit size a fund needs** ([5:32](https://youtu.be/vRP6sGyrBls?t=332), [6:13](https://youtu.be/vRP6sGyrBls?t=373)): about ten times the fund, if it holds 10% at the end. A $10 million fund needs a $100 million exit. A $450 million fund needs $4.5 billion.
 
-**Size check** ([9:01](https://youtu.be/vRP6sGyrBls?t=541)): what you sell × price × gross margin ≥ $100 million a year. At ten times revenue, that is about $1 billion in value.
+**Size check.** He gives a revenue example and includes gross margin in the formula. [9:01](https://youtu.be/vRP6sGyrBls?t=541) [9:42](https://youtu.be/vRP6sGyrBls?t=582) His [companion essay](https://www.nfx.com/post/scientists-view-vc) also mixes measures.
+
+**Editor's view.** Annual units × price measures revenue. Multiplying that by gross margin measures gross profit. The talk leaves the intended threshold ambiguous. Show both amounts and say which passes each interpretation. Apply a revenue multiple to revenue alone.
 
 **Deck order** ([15:53](https://youtu.be/vRP6sGyrBls?t=953), [10:22](https://youtu.be/vRP6sGyrBls?t=622)): who you are, the problem and its size, then everything else.
 
 ## Do this
 
-1. Look up the fund size of each investor on your list, and multiply by ten. Ask whether your company could reach that.
+1. Divide fund size by assumed ownership at exit. Ask if this return objective and ownership assumption fit the investor.
 2. Put the size multiplication on slide one or two.
 3. Move your own background to the front, and cut the technical detail.
 4. Write one sentence on what makes you different from ten similar teams.

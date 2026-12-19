@@ -1,34 +1,35 @@
 # Do people want it?
 
-Testing demand and product-market fit.
+**Decide what to test next.** Separate interest in the words, willingness to commit, repeated use and willingness to pay. Name the weakest link and propose the smallest experiment that could change the decision.
 
 ## Advice
 
 - Test the promise before the product. Run an ad to the right audience and count clicks and sign-ups. [W3 19:02](https://youtu.be/hHttiSBSbVo?t=1142) [W3 19:43](https://youtu.be/hHttiSBSbVo?t=1183)
-- Show it to ten people. If 8 to 10 say yes, build. If only 1 or 2 do, stop. In between, keep testing. [S2 53:20](https://youtu.be/2tEETESsz4s?t=3200)
+- A ten-person mock-up test is directional. Record who wanted what and what they did next. See the two readings below. [S2 53:20](https://youtu.be/2tEETESsz4s?t=3200) [W8 1:18:28](https://youtu.be/UyOm70tR2Ek?t=4708)
 - A strong sign is about eight in ten early customers naming the same use. Each liking something different is a warning. [C28 4:05](https://youtu.be/InPyNprQR0U?t=245)
-- If you are unsure whether you have product-market fit, you do not. [W3 27:13](https://youtu.be/hHttiSBSbVo?t=1633) [W1 56:35](https://youtu.be/2J7diwVjB8I?t=3395)
+- Uncertainty is a reason to look for stronger evidence. A small niche can have fit without enough paying demand to support the company. [W3 27:13](https://youtu.be/hHttiSBSbVo?t=1633) [W3 32:01](https://youtu.be/hHttiSBSbVo?t=1921)
 - When it is not working, change the message first, then the product, then the concept. [W3 27:13](https://youtu.be/hHttiSBSbVo?t=1633) [W3 27:55](https://youtu.be/hHttiSBSbVo?t=1675)
 - Do not scale acquisition before fit. Users leak away and the money goes with them. [W3 2:43](https://youtu.be/hHttiSBSbVo?t=163)
-- "One more feature will fix it" never turns out to be true. [W3 25:52](https://youtu.be/hHttiSBSbVo?t=1552) [W3 26:33](https://youtu.be/hHttiSBSbVo?t=1593)
-- Get far closer to customers than feels normal. Read what they read and go where they go. [W3 4:46](https://youtu.be/hHttiSBSbVo?t=286) [W3 5:26](https://youtu.be/hHttiSBSbVo?t=326)
+- When the core metrics are very poor, a small feature addition is unlikely to rescue them. [W3 26:33](https://youtu.be/hHttiSBSbVo?t=1593)
+- Learn the customer's work, language and constraints. The founder still owns the solution. [W3 4:46](https://youtu.be/hHttiSBSbVo?t=286) [S4 36:36](https://youtu.be/My02IkUg7Ug?t=2196)
 - Help people do what they already want to do, and make them feel successful doing it. [C17 12:29](https://youtu.be/nfKV87jjEsM?t=749) [C17 14:32](https://youtu.be/nfKV87jjEsM?t=872)
 
 ## Test your message before you build
 
-1. Write three to five groups of wording. [W8 1:05:26](https://youtu.be/UyOm70tR2Ek?t=3926)
-2. Make 5 to 20 ad texts and one strong image. Keep the image the same. [W8 1:09:35](https://youtu.be/UyOm70tR2Ek?t=4175) [W8 1:10:15](https://youtu.be/UyOm70tR2Ek?t=4215)
-3. Spend $400 to $2,000. [W8 1:10:15](https://youtu.be/UyOm70tR2Ek?t=4215)
-4. Stop when the top ad has about 100 clicks. [W8 1:10:55](https://youtu.be/UyOm70tR2Ek?t=4255)
-5. Never send the clicks to your homepage. [W8 1:14:58](https://youtu.be/UyOm70tR2Ek?t=4498)
+**Editor's view.** Name the buyer, their problem and the channel. Test language separately from acquisition. Decide which downstream action would count as evidence before comparing clicks. [W8 1:01:22](https://youtu.be/UyOm70tR2Ek?t=3682) [W8 1:04:05](https://youtu.be/UyOm70tR2Ek?t=3845) [W8 1:12:55](https://youtu.be/UyOm70tR2Ek?t=4375)
 
-The prices are from about 2015. With real people instead of ads: if 0 of 10 like it, try something new. If 2 of 10 do, vary it and show 30 more. If 9 of 10 do, drop everything else. [W8 1:18:28](https://youtu.be/UyOm70tR2Ek?t=4708) [W8 1:19:10](https://youtu.be/UyOm70tR2Ek?t=4750)
+1. Group the value propositions into three to five themes. [W8 1:05:26](https://youtu.be/UyOm70tR2Ek?t=3926)
+2. Keep the image fixed across copy variations. [W8 1:09:35](https://youtu.be/UyOm70tR2Ek?t=4175)
+3. Use a matching landing page. Compare qualified sign-ups or commitments with clicks to catch misleading winners. [W8 1:14:58](https://youtu.be/UyOm70tR2Ek?t=4498) [W8 1:12:55](https://youtu.be/UyOm70tR2Ek?t=4375)
 
-## Where NFX disagrees with itself
+The workshop's $400–$2,000 budget and roughly 100 clicks for the leading ad were rough suggestions from around 2015. Neither establishes a reliable sample size for today's test. [W8 1:10:15](https://youtu.be/UyOm70tR2Ek?t=4215) [W8 1:10:55](https://youtu.be/UyOm70tR2Ek?t=4255)
 
-| Question | One answer | Another answer | Editor's view |
-|---|---|---|---|
-| Should you ask customers? | Do not ask them what to build [S4 36:36](https://youtu.be/My02IkUg7Ug?t=2196) | Get very close to them [W3 4:46](https://youtu.be/hHttiSBSbVo?t=286) | Ask about their work, their words and their budget. Do not ask for features |
+## What if only two of ten say yes?
+
+- In the Outdoorsy supply-side software example, Currier treated one or two positive responses as a reason to abandon that proposal. Nine wanted it. The talk was probably recorded in 2023 or 2024. [S2 53:20](https://youtu.be/2tEETESsz4s?t=3200) [S2 54:01](https://youtu.be/2tEETESsz4s?t=3241)
+- In a workshop from around 2015, he suggested trying a different pitch with 30 more people when two liked it. He suspected the audience or wording could be wrong. [W8 1:18:28](https://youtu.be/UyOm70tR2Ek?t=4708) [W8 1:19:10](https://youtu.be/UyOm70tR2Ek?t=4750)
+
+**Editor's view.** Pause the build. Check the two buyers' willingness to use a real workflow or pay for a pilot. Ask the others why they passed. Retest if a specific buyer or message change could explain the split. Otherwise drop that offer. Ten opinions cannot establish product-market fit. Agree what observable commitment would change the decision before testing again.
 
 ## Notes behind this
 
