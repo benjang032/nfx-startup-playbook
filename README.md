@@ -30,7 +30,7 @@ These are unofficial notes. NFX did not make or endorse them. The talks and the 
 
 ## Try it
 
-Ask as you normally would. You don't need to mention NFX.
+Ask as you normally would. You don't need to mention NFX. If your assistant answers without the playbook, which smaller models often do, call the skill by name.
 
 ```text
 We charge £400 a month flat. Is that the right way to price it?
@@ -165,6 +165,8 @@ Four founder questions were answered with and without the skill, on Claude Sonne
 | Checks passed | 23 of 23 | 9 of 23 |
 | Video links given | 62 | 0 |
 | Links that are not in the notes | 0 | none to check |
+
+In Claude Code the skill came up by itself on founder questions that never mention NFX, and stayed quiet on six unrelated ones, such as a Stripe set-up question. That was on Claude Sonnet. On Claude Haiku it came up for one question in three, so name it there.
 
 Run the same questions yourself with `claude plugin eval . -j 4`.
 
