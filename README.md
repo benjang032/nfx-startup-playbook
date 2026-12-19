@@ -10,7 +10,6 @@
 
 <p align="center">
   <a href="https://github.com/benjang032/nfx-startup-playbook/stargazers"><img src="https://img.shields.io/github/stars/benjang032/nfx-startup-playbook?style=flat-square&color=111111&label=stars" alt="GitHub stars"></a>
-  <a href="https://skills.sh/benjang032/nfx-startup-playbook"><img src="https://skills.sh/b/benjang032/nfx-startup-playbook" alt="Installs on skills.sh"></a>
   <img src="https://img.shields.io/badge/videos-103-111111?style=flat-square" alt="103 videos">
   <img src="https://img.shields.io/badge/notes-73-111111?style=flat-square" alt="73 notes">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-111111?style=flat-square" alt="Apache 2.0 license"></a>
