@@ -144,7 +144,6 @@ NFX tracks 48 founder attributes of its own ([2:05](https://youtu.be/sGlqkqKihAg
 ## Read with care
 
 - **Title and content differ.** It promises mindsets that kill speed, but the list is mostly mindsets to adopt. He also says 21 at one point. He does not number 7, 11, 13 and 20 aloud; they are placed by order.
-- **Speaker:** not named here. Probably James Currier, because the four companies, the testing business and NFX match The Speed Talk.
 - **Era:** undated. It refers to Burgum's 2024 campaign in the past tense, so probably 2024 or later. The audience appears to be at Stanford.
 - **Slides not shown:** the 48 attributes, some marked red, are not read out.
 - **Only asserted:** a Harvard study, not identified, is said to find that tolerance for ambiguity and founder parents are the two best predictors. He also links childhood trauma, neurodivergence, Asperger's and ADD to success ([20:42](https://youtu.be/sGlqkqKihAg?t=1242)) without data.

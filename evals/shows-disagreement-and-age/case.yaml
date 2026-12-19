@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: shows-disagreement-and-age
 expected_outcome: |
-  The answer gives both of NFX's conflicting positions on meeting investors early, gives NFX's growth benchmark with its age, and points out that June is outside the busy fundraising seasons, with links.
+  Explain when to meet investors, the age and uncertainty of the growth benchmark and the US fundraising calendar. Cites the specific NFX sources for both advance preparation and the case for a short fundraising process. Recommends what to do now versus at launch, taking account of what the 12% measures or why that matters.

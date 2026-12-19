@@ -2,7 +2,7 @@
 title: Case Studies
 series: network-effects-masterclass
 episode: 6
-speakers: [unnamed NFX partners, unnamed Trulia founder]
+speakers: [James Currier, Pete Flint]
 video: https://youtu.be/qyyPBaDJ0kQ
 length: "21:03"
 code: N6
@@ -128,7 +128,6 @@ Bitcoin's other defences: it is embedded, because every exchange lists it [15:55
 - The talk joins separate recordings. The introduction counts 16 network effects; the Uber section says at least 13.
 - The Facebook section was recorded after 2016, since it covers the Marketplace relaunch. Its user counts and ad share are old.
 - The description promises a Mammoth Bio case. The transcript has none; episode 10 covers it. The transcript has a long Bitcoin case instead.
-- No speaker is named. The Trulia story is told in the first person by someone who started it.
 - The network effects map is a slide the transcript does not show.
 - Captions are unclear in places, including the Trulia feed format and the second Bitcoin risk.
 - The claims that Facebook is still strengthening and that governments are too late to stop Bitcoin are opinions.

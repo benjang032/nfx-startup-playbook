@@ -2,7 +2,7 @@
 title: The 40 Tactics of Speed
 series: speed-masterclass
 episode: 10
-speakers: []
+speakers: [James Currier]
 video: https://youtu.be/Yo_sk2dHaQQ
 length: "25:00"
 code: S10
@@ -108,7 +108,7 @@ The numbers below are the talk's own. It sorts them into planning and thinking (
 | Priority review | Half an hour a week | [15:12](https://youtu.be/Yo_sk2dHaQQ?t=912) |
 | Office only | Until over 100 people | [17:58](https://youtu.be/Yo_sk2dHaQQ?t=1078) |
 | Experiment length | 48 hours | [19:20](https://youtu.be/Yo_sk2dHaQQ?t=1160) |
-| Information needed to decide | 70% | [22:02](https://youtu.be/Yo_sk2dHaQQ?t=1322) |
+| Currier's rule for reversible decisions | 70% of the information | [22:02](https://youtu.be/Yo_sk2dHaQQ?t=1322) |
 
 ## Do this
 1. Write down everything your team is waiting for and remove one item today.
@@ -120,7 +120,6 @@ The numbers below are the talk's own. It sorts them into planning and thinking (
 7. List pending decisions, mark the reversible ones and settle them today.
 
 ## Read with care
-- The speaker is not named. He says he spent 20 years as CEO of four venture-backed companies.
 - He calls tactics 34 and 36 controversial. The 50% remote-work penalty and the claim that speed can't be taught are assertions without evidence.
 - Working 70 to 100 hours sits awkwardly with episode 1, which says speed doesn't mean working more hours.
 - On tactic 40 the captions say every "person" has one owner. It probably means every project.

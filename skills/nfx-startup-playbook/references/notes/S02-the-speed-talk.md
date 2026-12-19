@@ -20,7 +20,7 @@ topics: [speed, founder-psychology, team, leadership, metrics, fundraising, idea
 - Lessons
   - 1. Compete on number of moves
   - 2. Reset your idea of how long things take
-  - 3. Release daily and run 20 to 100 experiments a month
+  - 3. In software, aim for daily releases and 20 to 100 experiments a month
   - 4. Fix the time, then choose what fits
   - 5. Treat fear as the main cause of slowness
   - 6. Start with the skateboard, not a car wheel
@@ -56,7 +56,7 @@ topics: [speed, founder-psychology, team, leadership, metrics, fundraising, idea
 ### 2. Reset your idea of how long things take
 [4:06](https://youtu.be/2tEETESsz4s?t=246) School and large companies reward going slowly, so successful people carry a low speed bar without knowing it. Currier says this is not your fault, but you must reset it. His proof is examples (see the table below). [7:33](https://youtu.be/2tEETESsz4s?t=453) A web engineer built a working game in 21 days after games specialists asked for 12 to 14 months, partly because [8:13](https://youtu.be/2tEETESsz4s?t=493) he did not know it was supposed to be impossible. He asked for no meetings and half a designer. Three weeks after delivery the game had three million users. [11:42](https://youtu.be/2tEETESsz4s?t=702) Expect people with a low bar to call your pace wrong or dangerous, and do not let age or experience stop you.
 
-### 3. Release daily and run 20 to 100 experiments a month
+### 3. In software, aim for daily releases and 20 to 100 experiments a month
 [12:22](https://youtu.be/2tEETESsz4s?t=742) For software, that is his minimum for being in the game. Dragons of Atlantis ran 20 to 100 a week and [9:37](https://youtu.be/2tEETESsz4s?t=577) released four times a day with three million concurrent users. [10:19](https://youtu.be/2tEETESsz4s?t=619) Accelerator founders took weeks to persuade, then sped up once they released every day.
 
 ### 4. Fix the time, then choose what fits
@@ -181,7 +181,7 @@ topics: [speed, founder-psychology, team, leadership, metrics, fundraising, idea
 **Test demand without building**
 
 - Paper mock-ups in a folder ([53:20](https://youtu.be/2tEETESsz4s?t=3200))
-- The 10-person rule: 8 to 10 say yes, build; 1 or 2, stop; in between, test more ([53:20](https://youtu.be/2tEETESsz4s?t=3200)). Outdoorsy got 9 ([54:01](https://youtu.be/2tEETESsz4s?t=3241))
+- For Outdoorsy's supply-side software, Currier suggested building at 8 to 10 interested prospects out of 10, dropping that offer at 1 or 2 and experimenting in between. [S2 53:20](https://youtu.be/2tEETESsz4s?t=3200) Outdoorsy got 9. [S2 54:01](https://youtu.be/2tEETESsz4s?t=3241)
 - Landing page: do they click, and do they enter a card? ([54:01](https://youtu.be/2tEETESsz4s?t=3241))
 - Explainer video: Dropbox's list went from 5,000 to 75,000 overnight ([54:01](https://youtu.be/2tEETESsz4s?t=3241))
 - Email list or online form ([54:41](https://youtu.be/2tEETESsz4s?t=3281))
@@ -199,7 +199,7 @@ topics: [speed, founder-psychology, team, leadership, metrics, fundraising, idea
 ## Do this
 
 1. Put something live today. Work towards daily releases and at least 20 experiments this month.
-2. Show a paper version to 10 target customers and apply the 8-of-10 rule.
+2. Show a paper version to target customers. Compare the Outdoorsy example with the [earlier workshop's retest](W08-growth-talk-1.md) before deciding.
 3. Take a competitor's former head of sales to lunch.
 4. Project your priority list on Monday and make the lowest item earn its place.
 5. Start a daily metrics email to the whole team.

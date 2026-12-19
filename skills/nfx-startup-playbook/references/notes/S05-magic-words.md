@@ -122,7 +122,6 @@ topics: [positioning-and-language, virality, speed, product-market-fit, leadersh
 ## Read with care
 
 - **Recording date.** It is a live session, one of a series. He places the Meerkat founder's video obsession 10 years back and calls Anduril the hottest defence contractor now. It is probably from around 2025, later than episode 4.
-- **Speaker.** Only "James" is spoken here. Other episodes give the surname Currier.
 - **One word rarely acted alone.** Ringo's change also brought new sharing features. Slack also had a different design. The stories are single cases with no control.
 - **Asserted or second-hand.** He calls the Miller story apocryphal himself. The Avis ranking story has no source. The 22% does not say which metric moved, and the Facebook login gain has no number.
 - **Slides.** Several quotations and the diagram of fits at the end are on slides that are not fully read out.

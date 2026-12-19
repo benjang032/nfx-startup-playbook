@@ -43,6 +43,7 @@ Selina Tobaccowala co-founded Evite and Gixo, and was CTO and president of Surve
   - 21. Never negotiate with one buyer
   - 22. Expect a price range to be heard at its lowest
   - 23. Tell investors and staff early
+- Two outcomes from survey completion
 - Frameworks and checklists
 - Do this
 - Read with care
@@ -118,6 +119,10 @@ Selina Tobaccowala co-founded Evite and Gixo, and was CTO and president of Surve
 ### 23. Tell investors and staff early
 [1:00:46](https://youtu.be/f5g_ny3QyZo?t=3646) Investors heard while fundraising was still going on. [1:01:27](https://youtu.be/f5g_ny3QyZo?t=3687) Staff heard too, since a buyer of technology cares whether the engineers are keen. [1:02:09](https://youtu.be/f5g_ny3QyZo?t=3729) Keep the team on three to five key metrics, because better numbers help whether you raise or sell.
 
+## Two outcomes from survey completion
+
+SurveyMonkey used the completion page to recruit future survey creators and research panel respondents. Participation in the latter supported charity donations. The team kept testing both paths. [26:36](https://youtu.be/f5g_ny3QyZo?t=1596) [27:16](https://youtu.be/f5g_ny3QyZo?t=1636)
+
 ## Frameworks and checklists
 
 **Agree with your co-founder up front** ([2:44](https://youtu.be/f5g_ny3QyZo?t=164), [4:48](https://youtu.be/f5g_ny3QyZo?t=288), [6:09](https://youtu.be/f5g_ny3QyZo?t=369)): sale price, culture, areas of ownership, what each wants to learn, how much funding to take, how to handle staff problems.
@@ -133,7 +138,7 @@ Selina Tobaccowala co-founded Evite and Gixo, and was CTO and president of Surve
 
 | Company | Figures |
 |---|---|
-| Evite ([46:22](https://youtu.be/f5g_ny3QyZo?t=2782)) | $37 million raised, sold after the 2001 crash |
+| Evite ([46:22](https://youtu.be/f5g_ny3QyZo?t=2782)) | After raising $37 million, the founders had lost majority control. Investors pressed them to sell after the crash |
 | SurveyMonkey ([25:54](https://youtu.be/f5g_ny3QyZo?t=1554)) | Revenue up tenfold from about $20 million in six and a half years |
 | Gixo round considered ([42:59](https://youtu.be/f5g_ny3QyZo?t=2579)) | $15 to $20 million |
 

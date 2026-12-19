@@ -90,7 +90,7 @@ One CEO hesitated because he had let another senior person go two months before.
 He recalls research on production-line workers. Half were shown how their handle-pulling led to the finished product. Their productivity rose by more than 50% and stayed up. [17:02](https://youtu.be/Vxv8tSZFH_o?t=1022)
 
 ### 13. Repeat the vision, and do not assume people know it
-[17:44](https://youtu.be/Vxv8tSZFH_o?t=1064) He asks CEOs what their people think the strategy is. They answer that it was covered a few weeks ago and everyone knows. The captions then cut out. When they resume, he describes leaders who have signs up but can only offer labels such as startup culture or innovation culture. [20:19](https://youtu.be/Vxv8tSZFH_o?t=1219)
+[17:44](https://youtu.be/Vxv8tSZFH_o?t=1064) CEOs often believe a previous presentation settled the strategy. [18:24](https://youtu.be/Vxv8tSZFH_o?t=1104) The speaker asks an employee to explain it and compares their account with the CEO's. [18:49](https://youtu.be/Vxv8tSZFH_o?t=1129) Repeat the purpose. [19:33](https://youtu.be/Vxv8tSZFH_o?t=1173) Explain the fixed and flexible parts of the strategy so that changes as the company learns make sense. [20:07](https://youtu.be/Vxv8tSZFH_o?t=1207)
 
 ### 14. Force collaboration, because it is what makes you fast
 [20:19](https://youtu.be/Vxv8tSZFH_o?t=1219) A team beats an individual, and individuals working alone are slow. Step in hard when collaboration is missing. Co-founders who each guard their own domain cannot ask it of others. [20:59](https://youtu.be/Vxv8tSZFH_o?t=1259), [21:39](https://youtu.be/Vxv8tSZFH_o?t=1299)
@@ -138,7 +138,7 @@ He recalls research on production-line workers. Half were shown how their handle
 
 ## Do this
 
-1. Ask three people separately what the strategy is. If the answers differ, restate it this week.
+1. Ask an employee to describe the strategy unaided. Resolve gaps and explain what may change. [18:24](https://youtu.be/Vxv8tSZFH_o?t=1104) [19:33](https://youtu.be/Vxv8tSZFH_o?t=1173)
 2. Put one-on-ones in the calendar, at least every two weeks.
 3. Hold back your view in the next decision meeting until everyone else has spoken.
 4. If you doubt a hire, write what you need to see in the next few weeks and tell them.
@@ -148,7 +148,7 @@ He recalls research on production-line workers. Half were shown how their handle
 
 ## Read with care
 
-- **Missing captions.** YouTube's captions stop from about 18:22 to 20:19. The end of the vision section and the start of culture are lost. The text resumes mid-story, so the point about culture labels in lesson 13 is partial. Watch that stretch directly.
+- **Source.** The live YouTube transcript supplies the strategy exercise and flexible vision section missing from the earlier caption export. [18:24](https://youtu.be/Vxv8tSZFH_o?t=1104) [20:07](https://youtu.be/Vxv8tSZFH_o?t=1207)
 - **Recording date.** Uploaded December 2026 but probably older. It is probably from 2018 to 2020, as the advice assumes one office and never mentions remote work.
 - **Speaker.** Not named. He mentions Pete as someone else and draws on Israeli startups. Probably Gigi Levy-Weiss.
 - **No source given** for the production-line study, the nine-in-ten failure rate or the 10x difficulty claim. Treat them as illustrations.

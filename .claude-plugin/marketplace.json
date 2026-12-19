@@ -11,7 +11,7 @@
     {
       "name": "nfx-startup-playbook",
       "source": "./",
-      "description": "NFX's startup advice from 103 masterclass and workshop videos, sorted by the question a founder is facing, with a link to the moment in the video for every point. Unofficial notes.",
+      "description": "Unofficial guide to 103 NFX startup videos. Get a recommendation, a practical test and links to the relevant video passages or essays.",
       "category": "productivity"
     }
   ]

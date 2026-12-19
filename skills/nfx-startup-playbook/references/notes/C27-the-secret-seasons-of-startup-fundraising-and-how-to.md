@@ -13,7 +13,7 @@ topics: [fundraising, speed]
 
 # The Secret Seasons of Startup Fundraising (And How to Use Them)
 
-**Takeaway:** Investors follow a yearly calendar. Do all the preparation in the quiet months, start on the first day of a busy season, and finish fast, because a slow raise looks like a lack of interest.
+**Takeaway:** Omri describes a US fundraising calendar with a particular emphasis on bio companies. Prepare before the busiest periods and run a concentrated process.
 
 ## Lessons
 

@@ -1,6 +1,6 @@
 # What should we call it and say?
 
-Names, taglines, positioning and messages.
+**Test a name or line.** Write a clear version and a more distinctive one for the same buyer. Check what listeners think the product does, whether they can repeat the name and whether the promise leads to use.
 
 ## Advice
 
@@ -16,7 +16,7 @@ Names, taglines, positioning and messages.
 
 ## Describe the company in four parts
 
-We are building **[thing]** for **[whom]**. It is better because **[secret sauce]**. They buy it because **[time saved or revenue gained]**. [P1 0:41](https://youtu.be/M3wcS_oLqw4?t=41) [P6 0:41](https://youtu.be/XpX3IAkjurs?t=41)
+Describe the product, buyer, differentiator and reason to buy. [P6 0:41](https://youtu.be/XpX3IAkjurs?t=41) [P6 1:24](https://youtu.be/XpX3IAkjurs?t=84)
 
 ## Choose which benefit to sell
 
@@ -32,15 +32,15 @@ Strongest first. [S7 1:22](https://youtu.be/yJb-v3oiY68?t=82) [S7 2:03](https://
 
 ## Test your message before you build
 
-1. Write three to five groups of wording. [W8 1:05:26](https://youtu.be/UyOm70tR2Ek?t=3926)
-2. Make 5 to 20 ad texts and one strong image. Keep the image the same. [W8 1:09:35](https://youtu.be/UyOm70tR2Ek?t=4175) [W8 1:10:15](https://youtu.be/UyOm70tR2Ek?t=4215)
-3. Spend $400 to $2,000. [W8 1:10:15](https://youtu.be/UyOm70tR2Ek?t=4215)
-4. Stop when the top ad has about 100 clicks. [W8 1:10:55](https://youtu.be/UyOm70tR2Ek?t=4255)
-5. Never send the clicks to your homepage. [W8 1:14:58](https://youtu.be/UyOm70tR2Ek?t=4498)
+**Editor's view.** Name the buyer, their problem and the channel. Test language separately from acquisition. Decide which downstream action would count as evidence before comparing clicks. [W8 1:01:22](https://youtu.be/UyOm70tR2Ek?t=3682) [W8 1:04:05](https://youtu.be/UyOm70tR2Ek?t=3845) [W8 1:12:55](https://youtu.be/UyOm70tR2Ek?t=4375)
 
-The prices are from about 2015. With real people instead of ads: if 0 of 10 like it, try something new. If 2 of 10 do, vary it and show 30 more. If 9 of 10 do, drop everything else. [W8 1:18:28](https://youtu.be/UyOm70tR2Ek?t=4708) [W8 1:19:10](https://youtu.be/UyOm70tR2Ek?t=4750)
+1. Group the value propositions into three to five themes. [W8 1:05:26](https://youtu.be/UyOm70tR2Ek?t=3926)
+2. Keep the image fixed across copy variations. [W8 1:09:35](https://youtu.be/UyOm70tR2Ek?t=4175)
+3. Use a matching landing page. Compare qualified sign-ups or commitments with clicks to catch misleading winners. [W8 1:14:58](https://youtu.be/UyOm70tR2Ek?t=4498) [W8 1:12:55](https://youtu.be/UyOm70tR2Ek?t=4375)
 
-## Where NFX disagrees with itself
+The workshop's $400–$2,000 budget and roughly 100 clicks for the leading ad were rough suggestions from around 2015. Neither establishes a reliable sample size for today's test. [W8 1:10:15](https://youtu.be/UyOm70tR2Ek?t=4215) [W8 1:10:55](https://youtu.be/UyOm70tR2Ek?t=4255)
+
+## How to weigh different recommendations
 
 | Question | One answer | Another answer | Editor's view |
 |---|---|---|---|
@@ -50,7 +50,8 @@ The prices are from about 2015. With real people instead of ads: if 0 of 10 like
 
 - S5: [Magic Words](notes/S05-magic-words.md)
 - W8: [Growth Talk #1](notes/W08-growth-talk-1.md)
-- C36: [NFX Playbook For Naming Companies](notes/C36-nfx-startup-playbook-for-naming-companies.md)
+- C36: [NFX Playbook For Naming Companies](notes/C36-nfx-playbook-for-naming-companies.md)
 - W13: [Viral Growth](notes/W13-viral-growth.md)
 - C31: [Good vs. Great Companies: The Unseen Truths of Breakout Success - James Currier & Selina Tobaccowala](notes/C31-good-vs-great-companies-the-unseen-truths-of-breakout.md)
 - S7: [Speed to Revenue – Pricing and Conversion](notes/S07-speed-to-revenue-pricing-and-conversion.md)
+- P: [Pitch Deck Lessons](notes/P-pitch-deck-clips.md)

@@ -1,8 +1,8 @@
 {
   "name": "nfx-startup-playbook",
   "displayName": "NFX Startup Playbook (unofficial)",
-  "version": "1.0.0",
-  "description": "NFX's startup advice from 103 masterclass and workshop videos, sorted by the question a founder is facing, with a link to the moment in the video for every point. Unofficial notes.",
+  "version": "1.1.0",
+  "description": "Unofficial guide to 103 NFX startup videos. Get a recommendation, a practical test and links to the relevant video passages or essays.",
   "author": {
     "name": "Ben J",
     "url": "https://github.com/benjang032"

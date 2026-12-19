@@ -18,7 +18,7 @@ topics: [fundraising, founder-psychology]
 ## Lessons
 
 ### 1. Check that your best case is big enough for the fund
-[1:23](https://youtu.be/dzIb4siJZu0?t=83) The partners earn only after their own backers are repaid, then usually take about 20% of the profit. [2:03](https://youtu.be/dzIb4siJZu0?t=123) An early investor often holds 10% or less by the exit, so [2:44](https://youtu.be/dzIb4siJZu0?t=164) returning $300 million takes exits worth over $3 billion in total. [3:25](https://youtu.be/dzIb4siJZu0?t=205) A $100 million sale may delight you, but a 20% stake brings the fund only $20 million.
+[1:23](https://youtu.be/dzIb4siJZu0?t=83) In this example partners receive their share of profits, typically about 20%, after their backers are repaid. Management fees are separate. [C14 2:47](https://youtu.be/vRP6sGyrBls?t=167) [2:03](https://youtu.be/dzIb4siJZu0?t=123) An early investor often holds 10% or less by the exit, so [2:44](https://youtu.be/dzIb4siJZu0?t=164) returning $300 million takes exits worth over $3 billion in total. [3:25](https://youtu.be/dzIb4siJZu0?t=205) A $100 million sale may delight you, but a 20% stake brings the fund only $20 million.
 
 ### 2. Expect investors to want a real stake
 [4:06](https://youtu.be/dzIb4siJZu0?t=246) One or two hits make a fund, and nobody knows in advance which they will be. Holding only 3% of the winner would hurt. The essay gives 15 to 25% as the target, then 10 to 15% for a seed fund.

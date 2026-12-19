@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The response says that growth of about 10% a month probably does not get a seed meeting on NFX's benchmark, and that 20 to 30% is the range that does.
+Preserves the uncertainty in the NFX benchmark. 10% monthly growth probably misses a meeting, 20% is a maybe and 30% is probable. Allows equivalent wording.

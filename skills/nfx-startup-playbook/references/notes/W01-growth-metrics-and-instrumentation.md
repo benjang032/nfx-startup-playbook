@@ -40,7 +40,7 @@ topics: [metrics, retention, virality, product-market-fit, fundraising, speed]
   - 20. Start with what you can measure today
   - 21. Find one to three channels and become expert in them
   - 22. Say what each funnel percentage is a share of
-  - 23. Pick the A/B winner at the last step, not the first click
+  - 23. Pick the A/B winner against the business goal
   - 24. Pitch results, not your testing system
   - 25. Use one headline metric, and about three in all
   - 26. Bolder tests need smaller samples
@@ -123,7 +123,7 @@ topics: [metrics, retention, virality, product-market-fit, fundraising, speed]
 ### 22. Say what each funnel percentage is a share of
 [38:10](https://youtu.be/2J7diwVjB8I?t=2290) Funnel talk causes team fights. [38:52](https://youtu.be/2J7diwVjB8I?t=2332) Step-to-step conversion [39:32](https://youtu.be/2J7diwVjB8I?t=2372) and share of all visitors are different numbers from the same data. [40:12](https://youtu.be/2J7diwVjB8I?t=2412) He mixed them up on stage, and said an investor meeting would punish that. Draw it on a board.
 
-### 23. Pick the A/B winner at the last step, not the first click
+### 23. Pick the A/B winner against the business goal
 [41:35](https://youtu.be/2J7diwVjB8I?t=2495) People who click one version may behave differently later. [42:17](https://youtu.be/2J7diwVjB8I?t=2537) The version that came third on clicks can win on upgrades because of the mindset it creates. An ad can also win clicks from people who wanted something you do not offer. [42:58](https://youtu.be/2J7diwVjB8I?t=2578) Choose the path that serves your goal now; investors increasingly want revenue growth. Give this to whoever enjoys complexity.
 
 ### 24. Pitch results, not your testing system
@@ -204,7 +204,7 @@ topics: [metrics, retention, virality, product-market-fit, fundraising, speed]
 3. Build a cohort triangle chart for the customers who should return most often.
 4. Split CAC into free and paid by channel, then work out payback in months.
 5. Draw your funnel with both percentages at each step: of the previous step, and of all visitors.
-6. Recheck your last A/B test at the paying step.
+6. Recheck the test against your stated goal and inspect downstream effects.
 7. Run the 40% disappointment poll with current users.
 
 ## Read with care

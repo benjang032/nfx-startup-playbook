@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: weak-demand
+expected_outcome: |
+  Cites both the Outdoorsy example in S2 and the retest in W8. Explains why two of ten is inconclusive. Gives a practical check for a buyer, message or commitment that would change the build decision.

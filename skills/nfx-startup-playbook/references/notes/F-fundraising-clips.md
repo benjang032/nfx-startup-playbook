@@ -107,10 +107,10 @@ topics: [fundraising, founder-psychology, positioning-and-language]
 
 ## Do this
 
-1. Go through your pitch and add a number to each sentence that lacks one.
-2. Time the deck and cut it to eight minutes.
+1. Check which claims in the pitch have supporting numbers.
+2. Time the deck for the meeting slot. Aim for eight minutes in a half-hour first meeting.
 3. Write a one-page brief with location, headcount, business model and traction, and send it before your next meeting.
-4. Read what your next investor publishes, then change the deck's wording to match.
+4. Read what your next investor publishes. Use their terminology only where it accurately describes the business.
 5. Write the 30-second summary your contact could repeat on Monday.
 6. Pick five questions from the list and write the answers down in the meeting.
 7. After each batch of meetings, note whether interest is rising or flat.

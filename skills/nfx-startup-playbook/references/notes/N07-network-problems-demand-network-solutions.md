@@ -2,7 +2,7 @@
 title: Network Problems Demand Network Solutions
 series: network-effects-masterclass
 episode: 7
-speakers: [unnamed NFX partner]
+speakers: [James Currier]
 video: https://youtu.be/EXfMu6nBfrI
 length: "16:09"
 code: N7
@@ -91,7 +91,7 @@ topics: [network-effects, leadership, team, marketplaces, retention]
 - Connected people, share of economic activity and the thousandfold speed-up are stated without sources.
 - The claim that the long tail gets better off is argued, not shown with data.
 - The speaker is dismissive about Marx and Marxism. Treat that history as opinion.
-- Advice to let people leave freely assumes you already have the best liquidity. The talk does not cover what to do before then.
+- Currier expects high liquidity to encourage voluntary retention. He still advocates letting people leave and work on other networks. [11:57](https://youtu.be/EXfMu6nBfrI?t=717) [14:03](https://youtu.be/EXfMu6nBfrI?t=843)
 - The talk gives no example of a company doing all 12 things.
 - Items 3 and 9 overlap: both are about showing people their data.
 - Editor's view: for a business software company, items 3, 5, 6 and 7 are the easiest to turn into product features.
