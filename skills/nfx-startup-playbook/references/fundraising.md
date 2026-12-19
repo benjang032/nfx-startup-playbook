@@ -1,11 +1,16 @@
 # How do we raise money?
 
-**Prepare a raise.** State the strongest proof you have, the next risk to remove, what the money buys and which investors fund that stage. For a deck review, identify the audience and meeting stage. Rewrite unsupported claims as questions or mark the missing evidence.
+**Choose the task.**
+
+- **Review a deck.** Identify the audience and meeting stage. Keep the founder's slide numbers and review each slide in order. For each, explain what to keep, what needs evidence and how to improve it. Cover missing slides separately. Finish with a short ranked list of the most important changes before sending.
+- **Plan a raise.** State the strongest proof you have, the next risk to remove, what the money buys and which investors fund that stage. If a date is proposed, place it relative to both fundraising windows below and compare it with the next proof point and available runway.
 
 ## Contents
 
 - Advice
   - Before
+  - Choose a fundraising window
+  - Prepare the meeting
   - The pitch
   - The meeting
   - After
@@ -30,7 +35,24 @@
 **Editor's view.** Label actual transaction volume, revenue, pipeline and projections separately. Disclose how sign-ups were acquired. Never inflate projections to fit the pitch, even when a speaker describes doing so. [W14 19:13](https://youtu.be/3vGIlKvLA4U?t=1153)
 
 - For a fund seeking a single investment that can return the fund, divide fund size by expected ownership at exit to estimate the exit size required. Check that investor's strategy. [C14 6:13](https://youtu.be/vRP6sGyrBls?t=373) [C18 2:44](https://youtu.be/dzIb4siJZu0?t=164)
-- Omri's 2025 US calendar highlights January after the J.P. Morgan conference through spring break, especially for biotech, and Labor Day to Thanksgiving. Summer can mean less competition and slower decisions. Check actual investor schedules and runway. [C27 0:00](https://youtu.be/yJgx5I337I8?t=0) [C27 0:41](https://youtu.be/yJgx5I337I8?t=41)
+- Separate preparation from the formal raise. Test the next milestone and the pitch with relevant investors before scheduling a concentrated process. [C27 1:23](https://youtu.be/yJgx5I337I8?t=83) [C27 2:04](https://youtu.be/yJgx5I337I8?t=124)
+
+### Choose a fundraising window
+
+Omri describes two busy US windows in his 2025 talk, with particular emphasis on biotech. His calendar reflects personal experience. [C27 0:00](https://youtu.be/yJgx5I337I8?t=0) [C27 0:41](https://youtu.be/yJgx5I337I8?t=41)
+
+| Period | What to plan for |
+|---|---|
+| After the January J.P. Morgan conference until spring break | First busy window |
+| After spring break until the summer break | Moderate activity |
+| Summer break | Fewer competing pitches and slower committee decisions |
+| After Labor Day until Thanksgiving | Second busy window |
+| Winter holidays | Limited availability |
+
+**Editor's view.** A date between the two busy windows can still work. Check decision-makers' actual availability, the milestone date and cash runway before moving a raise. Do not assume an entire month has the same conditions in every market.
+
+### Prepare the meeting
+
 - Send the deck and a short company brief before the meeting. [F5 0:00](https://youtu.be/zvXywy_d5kY?t=0) [F5 0:40](https://youtu.be/zvXywy_d5kY?t=40)
 
 ### The pitch
