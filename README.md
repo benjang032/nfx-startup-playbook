@@ -58,7 +58,7 @@ npx skills add benjang032/nfx-playbook
 
 ### Any other chat
 
-Attach [nfx-playbook.md](nfx-playbook.md) to the conversation, or add it to a project's files. It is the whole playbook in one file of about 6,500 words, without the longer notes.
+Attach [nfx-playbook.md](nfx-playbook.md) to the conversation, or add it to a project's files. It is the whole playbook in one file of about 7,000 words, without the longer notes.
 
 ## What is inside
 
