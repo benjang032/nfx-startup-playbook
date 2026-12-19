@@ -117,7 +117,7 @@ Madhavan Ramanujam is a partner at the pricing firm Simon-Kucher and author of *
 ## Do this
 
 1. Pitch your next feature from a wireframe to customers, name a price, and ask why after every no.
-2. Ask the acceptable, expensive and prohibitive questions in each conversation, and log the numbers.
+2. Ask for acceptable, expensive and prohibitive prices and log the three numbers. [C1 9:00](https://youtu.be/p_8A4dxpJ2Y?t=540)
 3. Run the index question against a product your customers already buy.
 4. Write three or four fee structures that cost the customer the same, and see which they choose.
 5. Identify the upgrade trigger and test whether the free experience leaves enough value to sell.

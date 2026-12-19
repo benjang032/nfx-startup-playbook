@@ -121,8 +121,9 @@ topics: [pricing, speed, positioning-and-language, metrics]
 **Willingness-to-pay interview** [13:06](https://youtu.be/yJb-v3oiY68?t=786), from the book "Monetizing Innovation" [13:47](https://youtu.be/yJb-v3oiY68?t=827)
 1. Show four to ten potential customers a paper, Figma or slide mock-up and describe the benefits.
 2. Ask which price would feel suspiciously cheap, a bargain, expensive, and prohibitively expensive.
-3. Chart the answers and find the point that maximises revenue.
-4. Validate it with fake landing pages and checkouts.
+3. Currier plots the answers to estimate a promising price, then proposes testing it with a landing page and checkout.
+
+**Editor's view.** A small interview sample cannot establish a revenue optimum. Check whether a buyer will actually commit at the proposed price. For the distinct three-question interview, see [Ramanujam's pricing masterclass](C01-the-pricing-masterclass-with-madhavan-ramanujam-pete-flint.md). [C1 9:00](https://youtu.be/p_8A4dxpJ2Y?t=540)
 
 **Ways to present a price**
 

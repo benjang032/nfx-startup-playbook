@@ -220,12 +220,18 @@ The workshop's $400–$2,000 budget and roughly 100 clicks for the leading ad we
 
 ### Ask about price
 
-Show a mock-up to four to ten prospects and explain the benefit. Then ask which price would feel: [S7 13:06](https://youtu.be/yJb-v3oiY68?t=786)
+**First paid pilot.** Currier shows four to ten prospective buyers a mock-up, explains the benefit and asks for four prices. Use the same billing unit and period for each answer. [S7 13:06](https://youtu.be/yJb-v3oiY68?t=786) [S7 13:47](https://youtu.be/yJb-v3oiY68?t=827)
 
-1. suspiciously cheap
-2. a bargain
-3. expensive
-4. prohibitively expensive
+| Ask the buyer | What to record |
+|---|---|
+| How low would the price have to be for you to distrust the product? | Suspiciously cheap |
+| At what price would this feel like a bargain? | Easy purchase |
+| At what price would you need to think hard about the cost? | Expensive |
+| At what price would you rule it out entirely? | Prohibitively expensive |
+
+Ramanujam uses a different three-question interview. He asks for acceptable, expensive and prohibitive prices. He suggests the acceptable point for low-friction adoption and the expensive point as a clue to perceived value. [C1 9:00](https://youtu.be/p_8A4dxpJ2Y?t=540) [C1 9:41](https://youtu.be/p_8A4dxpJ2Y?t=581)
+
+**Editor's view.** For a first invoice, use the four questions to catch both a trust problem at the low end and resistance at the high end. If comparing responses from the two interviews, keep the acceptable price and the bargain price separate.
 
 If someone would not pay at all, ask why. [C1 6:17](https://youtu.be/p_8A4dxpJ2Y?t=377)
 
