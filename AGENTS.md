@@ -11,7 +11,7 @@ Run the command for the agent you are. Each one installs the same skill.
 | Claude Code | `claude plugin marketplace add benjang032/nfx-startup-playbook`, then `claude plugin install nfx-startup-playbook@nfx-startup-playbook` |
 | Codex | `codex plugin marketplace add benjang032/nfx-startup-playbook`, then `codex plugin add nfx-startup-playbook@nfx-startup-playbook` |
 | Any other coding agent | `npx skills add benjang032/nfx-startup-playbook` |
-| An agent with the GitHub CLI and no `npx` | `gh skill install benjang032/nfx-startup-playbook` |
+| An agent with the GitHub CLI and no `npx` | `gh skill install benjang032/nfx-startup-playbook nfx-startup-playbook` |
 
 If none of these fits, copy the folder `skills/nfx-startup-playbook` into your skills directory and keep its name.
 

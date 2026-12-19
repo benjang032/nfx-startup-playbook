@@ -75,7 +75,7 @@ npx skills add benjang032/nfx-startup-playbook
 The GitHub CLI can install it too:
 
 ```bash
-gh skill install benjang032/nfx-startup-playbook
+gh skill install benjang032/nfx-startup-playbook nfx-startup-playbook
 ```
 
 ### Claude Code
